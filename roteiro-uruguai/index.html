@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réveillon no Uruguai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a family road-trip guide, warm and clear
+   IDEA a roadside travel booklet: route signage, milestones, Uruguayan sky and Sun of May
+   PICTURE sunset scene over the Río de la Plata with the Chuí lighthouse, Casapueblo, La Mano and the family car; each day gets its own drawing
+   COLOUR celeste #3d97d6 fields, white ground, ink #0f2236, sun gold #f5b301 accent, Brazil green only on Brazilian legs
+   TYPE Barlow Condensed 800 (road-sign lettering) + Barlow
+   LAYOUT title band with key figures, full-width scene, stop line, then days as a hanging-date schedule; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1826);--ink:light-dark(#0f2236,#e8f1f8);--soft:light-dark(#4a5d70,#a9bccd);--sky:light-dark(#3d97d6,#123a5c);--skyt:light-dark(#e7f3fc,#10263b);--sun:#f5b301;--br:light-dark(#1d8a4b,#3fbf74);--line:light-dark(#d5e3ef,#24405a);--card:light-dark(#f6fafd,#0f2234)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,56px)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:18px}
+h3{font-size:24px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky);color:#fff;padding-bottom:20px}
+.top p{margin:8px 0 0;font-size:17px;max-width:60ch;opacity:.95}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:22px}
+.fg{border-top:3px solid var(--sun);padding-top:8px}
+.fg b{display:block;font:800 clamp(28px,4vw,38px)/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.fg span{font-size:14px;opacity:.9}
+.hero{display:block;width:100%;height:clamp(220px,34vw,420px);background:var(--sky)}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 14px;border-radius:22px;background:var(--skyt)}
+nav.scroll a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.stops{display:flex;flex-wrap:wrap;gap:0;margin:6px 0 0;padding:0;list-style:none;position:relative}
+.stops li{flex:1 1 110px;position:relative;padding:28px 6px 4px;font-size:15px}
+.stops li::before{content:"";position:absolute;top:10px;left:0;right:0;height:6px;background:var(--sky)}
+.stops li.br::before{background:var(--br)}
+.stops li::after{content:"";position:absolute;top:4px;left:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--ink)}
+.stops li.star::after{background:var(--sun)}
+.stops b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:19px;line-height:1.1}
+.stops small{color:var(--soft);font-size:13px}
+.days{list-style:none;margin:0;padding:0}
+.day{display:grid;grid-template-columns:7.5em minmax(0,1fr) 150px;gap:20px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.dt{font-family:"Barlow Condensed",sans-serif;line-height:1}
+.dt b{display:block;font-size:44px;font-weight:800}
+.dt span{font-size:17px;color:var(--soft);font-weight:600}
+.day h3{margin-bottom:4px}
+.meta{display:inline-block;font-weight:600;font-size:14px;background:var(--skyt);border-radius:6px;padding:2px 8px;margin-bottom:8px;white-space:nowrap}
+.meta.br{background:color-mix(in srgb,var(--br) 18%,transparent)}
+.day ul{margin:6px 0 0;padding-left:1.1em}
+.day li{margin:3px 0}
+.tip{margin-top:8px;padding:8px 12px;border-left:4px solid var(--sun);background:var(--card);font-size:15px}
+.ill{width:150px;height:112px;border-radius:10px;overflow:hidden;display:block}
+.alt{background:var(--skyt)}
+.ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.x{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.x svg{width:100%;height:120px;display:block}
+.x div{padding:12px 14px 16px}
+.x h3{font-size:22px}
+.x p{margin:6px 0 0;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;background:var(--sun);color:#1a1200;margin-top:6px}
+.tag.g{background:var(--sky);color:#fff}
+.tag.p{background:var(--ink);color:var(--bg)}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.bud{width:100%;border-collapse:collapse}
+.bud td,.bud th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.bud th{font-size:14px;color:var(--soft);font-weight:600}
+.bud td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar{height:10px;border-radius:5px;background:var(--sky);margin-top:5px}
+.bud tr.tot td{font-weight:700;font-size:18px;border-bottom:0}
+.big{font:800 clamp(44px,7vw,64px)/1 "Barlow Condensed",sans-serif;color:var(--sky)}
+.chk{list-style:none;padding:0;margin:0}
+.chk li{border-bottom:1px solid var(--line)}
+.chk label{display:flex;gap:12px;align-items:center;min-height:44px;padding:6px 0;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--sky);flex:none}
+.chk input:checked+span{text-decoration:line-through;color:var(--soft)}
+button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ct div{background:var(--card);border-radius:10px;padding:12px 14px}
+.ct b{display:block}
+.ct span{white-space:nowrap;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--soft)}
+footer a{color:inherit}
+@media(max-width:760px){.day{grid-template-columns:5.5em minmax(0,1fr)}.ill{grid-column:2;width:100%;max-width:320px;height:120px}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.dt b{font-size:34px}.stops li{flex-basis:46%}}
+@media(prefers-reduced-motion:no-preference){.sun{animation:rise 3s ease-out both}@keyframes rise{from{transform:translateY(40px)}to{transform:none}}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86c9"/><stop offset="1" stop-color="#9fd3f3"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b955"/><stop offset="1" stop-color="#fde2a7"/></linearGradient>
+<linearGradient id="gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1630"/><stop offset="1" stop-color="#22406e"/></linearGradient>
+<symbol id="i-farol" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 86q40-8 80 0t80 0v34H0z" fill="#1f6fae"/><path d="M0 98q40-6 80 0t80 0v22H0z" fill="#e9d8a6"/><path d="M60 22h14l7 70H53z" fill="#fff"/><path d="M57 40h20l1.6 12H55.4zM55 64h24l1.6 12H53.4z" fill="#d6302b"/><rect x="58" y="12" width="18" height="12" rx="2" fill="#0f2236"/><path d="M76 16l60-14v24z" fill="#f5b301" opacity=".55"/><path d="M53 92h28l4 6H49z" fill="#0f2236"/></symbol>
+<symbol id="i-carro" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 70q50-22 90-8t70-4v62H0z" fill="#2f9a5a"/><path d="M0 92h160v28H0z" fill="#3a4450"/><path d="M0 104h20m14 0h20m14 0h20m14 0h20m14 0h20" stroke="#f5b301" stroke-width="3"/><path d="M48 84l10-14h34l12 14h12v12H40V84z" fill="#d6302b"/><path d="M62 72h12v11H55zM78 72h12l9 11H78z" fill="#cfe9fb"/><circle cx="58" cy="96" r="7" fill="#0f2236"/><circle cx="102" cy="96" r="7" fill="#0f2236"/><circle cx="130" cy="24" r="12" fill="#f5b301"/></symbol>
+<symbol id="i-salvo" viewBox="0 0 160 120"><rect width="160" height="120" fill="#f8c77a"/><circle cx="118" cy="40" r="16" fill="#fff3c9"/><path d="M0 92h160v28H0z" fill="#2a6f9e"/><path d="M58 92V50h44v42z" fill="#e3d6bf"/><path d="M68 50V30h24v20z" fill="#d7c7aa"/><path d="M73 30V18h14v12z" fill="#cbb995"/><path d="M76 18l4-10 4 10z" fill="#0f2236"/><path d="M62 58h36M62 66h36M62 74h36M62 82h36" stroke="#9c8a6c" stroke-width="2"/><path d="M8 92V70h20v22zM30 92V62h18v30zM112 92V66h18v26zM134 92V74h18v18z" fill="#7c93a8"/></symbol>
+<symbol id="i-mano" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 70h160v14H0z" fill="#1f6fae"/><path d="M0 80q80-10 160 0v40H0z" fill="#f1dfae"/><g fill="#d9d4cc" stroke="#9aa3ad" stroke-width="1.5"><path d="M34 100V58a7 7 0 0 1 14 0v42z"/><path d="M56 100V42a7 7 0 0 1 14 0v58z"/><path d="M78 100V38a7 7 0 0 1 14 0v62z"/><path d="M100 100V48a7 7 0 0 1 14 0v52z"/><path d="M118 100l10-30a6 6 0 0 1 11 4l-8 26z"/></g><path d="M28 104h118" stroke="#c9b37b" stroke-width="6" stroke-linecap="round"/></symbol>
+<symbol id="i-colonia" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 84h160v36H0z" fill="#8a8f96"/><g fill="#a7abb1"><circle cx="12" cy="96" r="5"/><circle cx="30" cy="104" r="5"/><circle cx="52" cy="96" r="5"/><circle cx="74" cy="106" r="5"/><circle cx="96" cy="96" r="5"/><circle cx="118" cy="104" r="5"/><circle cx="140" cy="96" r="5"/></g><path d="M14 84V54h56v30z" fill="#f3efe6"/><path d="M10 56l32-18 32 18z" fill="#c4562f"/><path d="M26 84V66h12v18z" fill="#3a6fa0"/><path d="M50 74h12v-8H50z" fill="#3a6fa0"/><path d="M110 84l4-56h12l4 56z" fill="#f3efe6"/><rect x="111" y="18" width="18" height="12" rx="2" fill="#0f2236"/><path d="M112 50h16M111 64h18" stroke="#c9c2b2" stroke-width="3"/></symbol>
+<symbol id="i-vinho" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 60q60-26 160-6v66H0z" fill="#6fae4a"/><path d="M0 80q70-24 160-8v48H0z" fill="#4c8e36"/><g stroke="#2f6424" stroke-width="3"><path d="M0 74q60-22 160-6M0 88q60-22 160-6M0 102q60-22 160-6M0 116q60-22 160-6"/></g><g fill="#5b2a6e"><circle cx="118" cy="30" r="6"/><circle cx="130" cy="30" r="6"/><circle cx="124" cy="40" r="6"/><circle cx="112" cy="40" r="6"/><circle cx="136" cy="40" r="6"/><circle cx="118" cy="50" r="6"/><circle cx="130" cy="50" r="6"/><circle cx="124" cy="60" r="6"/></g><path d="M124 24q4-10 14-10" stroke="#2f6424" stroke-width="3" fill="none"/></symbol>
+<symbol id="i-fogos" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gn)"/><path d="M0 92q40-6 80 0t80 0v28H0z" fill="#081022"/><g stroke-width="3" stroke-linecap="round"><g stroke="#f5b301"><path d="M50 40v-18M50 40v18M50 40h-18M50 40h18M50 40l-13-13M50 40l13 13M50 40l13-13M50 40l-13 13"/></g><g stroke="#ff6f91"><path d="M112 30v-14M112 30v14M112 30h-14M112 30h14M112 30l-10-10M112 30l10 10M112 30l10-10M112 30l-10 10"/></g><g stroke="#7fd3ff"><path d="M86 62v-10M86 62v10M86 62h-10M86 62h10"/></g></g><path d="M0 100h160" stroke="#f5b301" stroke-width="2" opacity=".5"/></symbol>
+<symbol id="i-praia" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 70q40-6 80 0t80 0v50H0z" fill="#1f6fae"/><path d="M0 88q80-12 160 0v32H0z" fill="#f1dfae"/><path d="M60 98l14-56" stroke="#0f2236" stroke-width="3"/><path d="M40 50q34-28 68 0z" fill="#f5b301"/><path d="M57 50q17-28 34 0" fill="#fff"/><rect x="88" y="94" width="34" height="8" rx="3" fill="#d6302b"/><circle cx="30" cy="26" r="12" fill="#fff3c9"/></symbol>
+<symbol id="i-ponte" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 84h160v36H0z" fill="#3b7fae"/><path d="M0 58h160v10H0z" fill="#b9a789"/><g fill="#b9a789"><path d="M6 68h18v20H6zM46 68h18v20H46zM86 68h18v20H86zM126 68h18v20h-18z"/></g><g fill="url(#gd)"><path d="M24 84q11-20 22 0zM64 84q11-20 22 0zM104 84q11-20 22 0z"/></g><path d="M0 56h160" stroke="#7d6e55" stroke-width="3"/><path d="M8 52h4v-8h-4zM148 52h4v-8h-4z" fill="#0f2236"/></symbol>
+<symbol id="i-cerro" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 94q80-74 160 0v26H0z" fill="#5f8f4a"/><path d="M62 46h36v14H62z" fill="#e3d6bf"/><path d="M60 42h40v6H60z" fill="#cbb995"/><path d="M76 34h8v10h-8z" fill="#cbb995"/><path d="M0 98h160v22H0z" fill="#1f6fae"/><path d="M80 34v-12l10 4-10 4" fill="#5aa9e6" stroke="#0f2236" stroke-width="1.5"/></symbol>
+</defs>
+</svg>
+
+<header class="band top">
+<div class="wrap">
+<h1>Réveillon no Uruguai, de carro</h1>
+<p>Curitiba → extremo sul do Brasil → Montevidéu, com Punta del Este, Colônia e a virada na Rambla. 25 de dezembro a 3 de janeiro, 3 adultos e 2 adolescentes.</p>
+<div class="figs">
+<div class="fg"><b>10 dias</b><span>de 25/12 a 03/01</span></div>
+<div class="fg"><b>≈ 4.000 km</b><span>na estrada, ida e volta</span></div>
+<div class="fg"><b>33°45′ S</b><span>Barra do Chuí, ponto mais ao sul do Brasil</span></div>
+<div class="fg"><b>≈ R$ 23 mil</b><span>orçamento total para 5</span></div>
+</div>
+</div>
+</header>
+
+<svg class="hero" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração: pôr do sol sobre o Rio da Prata, com o farol da Barra do Chuí, a Casapueblo, La Mano e o carro da família na estrada">
+<defs>
+<linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d97d6"/><stop offset=".62" stop-color="#f6c66b"/><stop offset="1" stop-color="#f39a4c"/></linearGradient>
+<linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c79b5"/><stop offset="1" stop-color="#174d7d"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#hs)"/>
+<g class="sun"><circle cx="600" cy="262" r="62" fill="#f5b301"/><g stroke="#f5b301" stroke-width="7" stroke-linecap="round"><path d="M600 176v-30M600 348v30M514 262h-30M686 262h30M539 201l-21-21M661 201l21-21M539 323l-21 21M661 323l21 21"/></g></g>
+<path d="M0 268q150-14 300 0t300 0 300 0 300 0v152H0z" fill="url(#hw)"/>
+<path d="M0 300q120-10 240 0t240 0 240 0 240 0 240 0" stroke="#9fd3f3" stroke-width="3" fill="none" opacity=".5"/>
+<path d="M0 330q140 -26 330 -10q60 6 110 30H0z" fill="#e9cf8f"/>
+<path d="M112 316V150h4l16-8 16 8h4v166z" fill="#fff"/>
+<path d="M114 180h36v18h-36zM114 232h36v18h-36zM114 284h36v18h-36z" fill="#d6302b"/>
+<rect x="116" y="122" width="32" height="24" rx="3" fill="#0f2236"/>
+<path d="M148 128l200-46v46z" fill="#fff3c9" opacity=".45"/>
+<path d="M820 268c10-60 40-80 70-88 30-10 50-30 80-30s56 20 80 28c40 12 70 40 80 90z" fill="#f7f3ea"/>
+<g fill="#cfe3f2"><ellipse cx="880" cy="230" rx="8" ry="12"/><ellipse cx="930" cy="206" rx="8" ry="12"/><ellipse cx="985" cy="200" rx="8" ry="12"/><ellipse cx="1040" cy="216" rx="8" ry="12"/><ellipse cx="1090" cy="246" rx="8" ry="12"/></g>
+<path d="M940 156q16-22 32-2q12-16 26 0" fill="#f7f3ea"/>
+<path d="M760 270q200-30 440 6v26H760z" fill="#7a5b3e"/>
+<g fill="#e5e1da" stroke="#9aa3ad" stroke-width="2"><path d="M470 352v-46a9 9 0 0 1 18 0v46z"/><path d="M496 352v-64a9 9 0 0 1 18 0v64z"/><path d="M522 352v-70a9 9 0 0 1 18 0v70z"/><path d="M548 352v-58a9 9 0 0 1 18 0v58z"/></g>
+<path d="M0 360q300-30 600-12t600 4v68H0z" fill="#3a4450"/>
+<path d="M0 392q300-24 600-12t600 4" stroke="#f5b301" stroke-width="5" stroke-dasharray="40 30" fill="none"/>
+<g transform="translate(760 330)"><path d="M0 26l18-24h62l20 24h18v20H-12V26z" fill="#d6302b"/><path d="M24 6h22v19H12zM52 6h24l15 19H52z" fill="#cfe9fb"/><circle cx="12" cy="46" r="11" fill="#0f2236"/><circle cx="92" cy="46" r="11" fill="#0f2236"/><rect x="16" y="-12" width="70" height="12" rx="3" fill="#1a1a1a"/></g>
+</svg>
+
+<nav class="scroll" aria-label="Seções">
+<a href="#rota">Rota</a><a href="#dias">Dia a dia</a><a href="#extras">Mais passeios</a><a href="#orcamento">Orçamento</a><a href="#checklist">Checklist</a><a href="#contatos">Contatos</a>
+</nav>
+
+<section class="band" id="rota">
+<div class="wrap">
+<h2>A rota em paradas</h2>
+<ol class="stops" id="stops"></ol>
+<p style="color:var(--soft);font-size:15px;margin:14px 0 0">Verde: trechos no Brasil. Azul: Uruguai. Amarelo: os marcos geográficos da viagem. A ida é pelo Chuí, para registrar o extremo sul, e a volta é por Jaguarão, um caminho um pouco mais curto e com paisagem nova.</p>
+</div>
+</section>
+
+<section class="band alt" id="dias">
+<div class="wrap">
+<h2>Dia a dia</h2>
+<ol class="days" id="days"></ol>
+</div>
+</section>
+
+<section class="band" id="extras">
+<div class="wrap">
+<h2>Mais passeios que valem a pena</h2>
+<p style="margin:-6px 0 20px;max-width:70ch">Selecionei pensando em marcos geográficos, como os que vocês gostam, e em programas para os adolescentes. Ao lado de cada um está o dia em que ele encaixa sem apertar o roteiro. Confirme os horários antes de ir, porque em 31/12 e 1º/01 muita coisa fecha.</p>
+<div class="ex" id="ex"></div>
+</div>
+</section>
+
+<section class="band alt" id="orcamento">
+<div class="wrap cols">
+<div>
+<h2>Orçamento para 5 pessoas</h2>
+<table class="bud"><thead><tr><th>Item</th><th style="text-align:right">Faixa estimada</th></tr></thead><tbody id="bud"></tbody></table>
+</div>
+<div>
+<p style="margin:0;color:var(--soft);font-weight:600">Número para planejar</p>
+<div class="big">R$ 23.000</div>
+<p>A faixa vai de <b>R$ 20.600 a 26.200</b>, já com 10% de reserva. Mais da metade do total é comida no Uruguai, então cada jantar no apartamento em vez do restaurante economiza bastante.</p>
+<p><b>Já considerado:</b> hospedagem gratuita em Montevidéu, café da manhã e ceia em casa, sem Buenos Aires.</p>
+<p><b>Fora da conta:</b> compras e free shop, revisão do carro, ceia de Réveillon em restaurante (US$ 400 a 750 a mais).</p>
+<p style="font-size:14px;color:var(--soft)">Valores estimados com câmbio de R$ 5,50 e UYU 40 por dólar. Confira os preços perto da data.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="checklist">
+<div class="wrap cols">
+<div>
+<h2>Checklist antes de sair</h2>
+<ul class="chk" id="chk"></ul>
+<p><button type="button" id="reset">Desmarcar tudo</button></p>
+<p style="font-size:14px;color:var(--soft)">As marcações ficam salvas só neste aparelho.</p>
+</div>
+<div>
+<h2>Regras na estrada</h2>
+<ul style="padding-left:1.1em;margin:0">
+<li><b>Tolerância zero para álcool</b> ao volante no Uruguai. Na vinícola, quem dirige não bebe. No Réveillon, vão a pé até a Rambla.</li>
+<li><b>Farol baixo aceso</b> o tempo todo nas rodovias uruguaias.</li>
+<li><b>Pedágios:</b> levem pesos uruguaios em dinheiro e confirmem como estrangeiros pagam na cabine manual.</li>
+<li><b>Gasolina</b> é bem mais cara no Uruguai. Encham o tanque no Chuí, do lado brasileiro.</li>
+<li><b>Aduana:</b> na entrada pelo Chuy, o carro recebe a admissão temporária. Na saída, apresentem o mesmo papel em Río Branco.</li>
+<li><b>Carta Verde, CNH e CRLV impressos.</b> Documento digital costuma não ser aceito.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="contatos">
+<div class="wrap">
+<h2>Contatos úteis</h2>
+<div class="ct">
+<div><b>Emergência no Uruguai</b><span>911</span></div>
+<div><b>Emergência no Brasil</b><span>190 polícia · 192 SAMU · 193 bombeiros</span></div>
+<div><b>La Perdiz (Punta Carretas)</b><span>+598 2711 8963</span><br>Guipúzcoa 350. Reserve antes.</div>
+<div><b>Bodega Juanicó</b><span>visit@juanico.com</span><br>Visitas só com agendamento.</div>
+<div><b>Consulado do Brasil em Montevidéu</b>Confira o telefone de plantão em gov.br/mre antes de viajar.</div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p>Distâncias, horários e preços são estimativas feitas a partir de guias e notícias de 2025 e 2026. Confirme direto com cada lugar antes de ir. Fontes: <a href="https://en.wikipedia.org/wiki/Barra_do_Chu%C3%AD">Barra do Chuí</a>, <a href="https://www.cadena3.com/noticia/edicion-2026/lapataia-el-paraiso-del-dulce-de-leche-en-punta-del-este_494236">Lapataia</a>, <a href="https://www.civitatis.com/ar/montevideo/visita-bodega-bouza">Bodega Bouza</a>, <a href="https://www.winetourism.com/es/bodega/bodega-marichal/">Bodega Marichal</a>, <a href="https://en.wikipedia.org/wiki/Route_8_(Uruguay)">Ruta 8</a>, <a href="https://www.gov.br/prf/pt-br/cartilha-mercosul-2023-versao-6-0-portugues.pdf">Cartilha Mercosul (PRF)</a>, <a href="https://www.tripadvisor.com/Restaurant_Review-g294323-d1529010-Reviews-La_Perdiz_Restaurant_Parrillada-Montevideo_Montevideo_Department.html">La Perdiz</a>.</p>
+</div>
+</footer>
+
+<script>
+{
+const stops=[
+ ["Curitiba","partida 25/12","br"],
+ ["Porto Alegre","pernoite","br"],
+ ["Barra do Chuí","extremo sul","br star"],
+ ["Montevidéu","base 26/12 a 2/01",""],
+ ["Punta del Este","rio encontra o mar","star"],
+ ["Colônia","patrimônio da UNESCO",""],
+ ["Río Branco · Jaguarão","Ponte Mauá","star"],
+ ["Pelotas / POA","pernoite","br"],
+ ["Curitiba","chegada 03/01","br"]
+];
+document.getElementById('stops').innerHTML=stops.map(s=>`<li class="${s[2]}"><b>${s[0]}</b><small>${s[1]}</small></li>`).join('');
+
+const days=[
+ {d:"25",w:"sex · dez",t:"Curitiba → Porto Alegre",m:"≈ 710 km · 9 h",br:1,i:"carro",l:["Saiam cedo. Como é Natal, levem lanche e água, porque muitos restaurantes de estrada vão estar fechados.","Pernoite em Porto Alegre. Se der para sair na noite do dia 24, durmam em Pelotas e o dia 26 fica bem mais curto."]},
+ {d:"26",w:"sáb · dez",t:"Barra do Chuí e chegada a Montevidéu",m:"≈ 880 km · 11 h + paradas",br:1,i:"farol",l:["Saída às 6h. Porto Alegre → Chuí pela BR-116 e BR-471, passando pela Reserva do Taim (atenção à velocidade e aos animais na pista).","<b>Barra do Chuí</b>: o farol e o marco do extremo sul do Brasil, a 33°45′07″ S, cerca de 20 minutos do centro do Chuí.","Foto com um pé em cada país na Avenida Internacional, entre Chuí e Chuy.","Aduana do Chuy: carimbo de entrada e admissão temporária do carro. Depois, Ruta 9 até Montevidéu (≈ 340 km)."],tip:"Abasteçam do lado brasileiro antes da fronteira."},
+ {d:"27",w:"dom · dez",t:"Montevidéu sem pressa",m:"a pé e de carro",i:"salvo",l:["De manhã, a <b>Feira de Tristán Narvaja</b>, que só acontece aos domingos.","Ciudad Vieja, Plaza Independencia e o Palacio Salvo. Almoço no Mercado del Puerto.","Pôr do sol na Rambla de Pocitos.","Jantar especial: <b>La Perdiz</b>, em Punta Carretas (reservar)."]},
+ {d:"28",w:"seg · dez",t:"Punta del Este",m:"≈ 130 km cada trecho",i:"mano",l:["<b>Lapataia</b> em Punta Ballena: fazenda com panquecas de doce de leite e animais. Os horários variam, então confirmem antes.","<b>Casapueblo</b>, a casa-museu branca de Carlos Páez Vilaró, debruçada sobre o mar.","<b>La Mano</b>, na Playa Brava, e a ponta da península, marco do encontro do <b>Rio da Prata com o Atlântico</b>.","Porto, onde costuma haver leões-marinhos, e a Av. Gorlero."],tip:"Se incluírem uma vinícola da região, escolham um motorista que não beba."},
+ {d:"29",w:"ter · dez",t:"Colônia do Sacramento",m:"≈ 180 km cada trecho",i:"colonia",l:["<b>Bairro Histórico</b>, patrimônio mundial da UNESCO: Portón de Campo, Calle de los Suspiros e o farol, que tem subida até o topo.","Almoço na orla do Rio da Prata. Do outro lado, a 50 km, fica Buenos Aires.","Na volta, a Plaza de Toros do Real de San Carlos, um pouco fora do centro."]},
+ {d:"30",w:"qua · dez",t:"Vinícola e Cerro de Montevidéu",m:"≈ 40 km até Canelones",i:"vinho",l:["De manhã, vinícola em Canelones. A <b>Bouza não aceita menores de 18</b>. Para ir com os adolescentes, perguntem à Marichal, à Castillo Viejo ou à Varela Zarranz. A Juanicó só recebe com agendamento.","À tarde, o <b>Cerro de Montevidéu</b>, o morro que dá nome à cidade, com a Fortaleza General Artigas e vista da baía."]},
+ {d:"31",w:"qui · dez",t:"Réveillon",m:"dia leve",i:"fogos",l:["Manhã de praia em Pocitos ou Ramírez.","Façam as compras da ceia cedo, porque os mercados fecham antes do horário normal.","Ceia no apartamento. Perto da meia-noite, caminhem até a Rambla para o brinde e os fogos."],tip:"Nada de carro depois do brinde. No Uruguai a tolerância ao álcool é zero."},
+ {d:"1",w:"sex · jan",t:"Descanso",m:"cidade fechada",i:"praia",l:["Muitos restaurantes, museus e lojas fecham. É dia de praia, Rambla e malas.","Abasteçam o carro e deixem tudo pronto para sair cedo."]},
+ {d:"2",w:"sáb · jan",t:"Volta por Jaguarão",m:"≈ 550 km até Pelotas",i:"ponte",l:["Ruta 8 pelo interior, passando por Minas e Treinta y Tres.","Saída do Uruguai em <b>Río Branco</b>, com os free shops para as últimas compras.","<b>Ponte Internacional Barão de Mauá</b>, de 1930, sobre o rio Jaguarão.","Pernoite em <b>Pelotas</b>, a terra dos doces, ou em Porto Alegre (≈ 810 km)."]},
+ {d:"3",w:"dom · jan",t:"Chegada a Curitiba",m:"≈ 970 km de Pelotas · 710 km de POA",br:1,i:"carro",l:["Caminho de volta pela BR-116 e pela BR-101.","Se acharem o trecho longo, façam paradas a cada 2 horas e revezem o volante."]}
+];
+document.getElementById('days').innerHTML=days.map(x=>`<li class="day"><div class="dt"><b>${x.d}</b><span>${x.w}</span></div><div><h3>${x.t}</h3><span class="meta${x.br?' br':''}">${x.m}</span><ul>${x.l.map(s=>`<li>${s}</li>`).join('')}</ul>${x.tip?`<div class="tip">${x.tip}</div>`:''}</div><svg class="ill" aria-hidden="true"><use href="#i-${x.i}"/></svg></li>`).join('');
+
+const ex=[
+ ["farol","Fortaleza de Santa Teresa","Forte do século XVIII na Ruta 9, a uns 35 km do Chuy, dentro de um parque à beira-mar. É uma parada rápida no caminho.","26/12, se houver tempo, ou como desvio","g","No caminho"],
+ ["praia","Punta del Diablo","Vila de pescadores com casinhas coloridas e praias bonitas, a uns 45 km do Chuy.","26/12, para almoçar","g","No caminho"],
+ ["mano","Puente de La Barra","A ponte ondulada de Punta del Este, que faz o carro subir e descer como numa montanha-russa. Logo depois fica José Ignacio, com seu farol.","28/12","p","Com adolescentes"],
+ ["farol","Isla de Lobos","Ilha com uma das maiores colônias de lobos-marinhos da América do Sul. Há passeios de barco saindo do porto de Punta del Este.","28/12, reservando antes","y","Natureza"],
+ ["cerro","Piriápolis e Cerro San Antonio","Balneário antigo, com teleférico até o alto do morro e vista da costa. Fica a 20 minutos do caminho para Punta.","28/12, na ida","g","No caminho"],
+ ["salvo","Estádio Centenário e Museo del Fútbol","Palco da final da primeira Copa do Mundo, em 1930. O estádio é Monumento Histórico do Futebol Mundial pela FIFA.","27/12 ou 30/12","p","Com adolescentes"],
+ ["salvo","Museo Andes 1972","Conta a história do avião que caiu nos Andes, a mesma do filme A Sociedade da Neve. É emocionante e marca muito os adolescentes.","27/12 ou 30/12","p","Com adolescentes"],
+ ["carro","Km 0 do Uruguai","Na Plaza Cagancha, em Montevidéu, começa a contagem de quilômetros das estradas do país. É um item a mais para a sua coleção de marcos.","27/12, junto com a Ciudad Vieja","y","Marco geográfico"],
+ ["salvo","Palacio Salvo e Teatro Solís","Visitas guiadas ao prédio que já foi o mais alto da América do Sul e ao teatro mais antigo do país.","27/12 ou 30/12","g","Montevidéu"],
+ ["ponte","Lagoa Mirim","A lagoa binacional fica perto de Jaguarão e é uma das maiores do Brasil. Dá para fazer um mirante rápido na volta.","2/01","y","Marco geográfico"],
+ ["vinho","Doces de Pelotas","Os doces portugueses de Pelotas têm Indicação Geográfica. Parem em uma doceria tradicional antes do pernoite.","2/01","g","No caminho"],
+ ["praia","Cabo Polonio (se trocarem um dia)","Vila sem estrada, alcançada por caminhões 4x4 entre dunas, com farol e lobos-marinhos. Fica a 3 horas de Montevidéu, então só cabe no lugar de Colônia ou Punta.","no lugar de um passeio","y","Para trocar"]
+];
+const tc={g:"g",p:"p",y:""};
+document.getElementById('ex').innerHTML=ex.map(e=>`<article class="x"><svg viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#i-${e[0]}"/></svg><div><h3>${e[1]}</h3><span class="tag ${tc[e[4]]}">${e[5]}</span><p>${e[2]}</p><p style="color:var(--soft);font-size:14px">Encaixe: ${e[3]}</p></div></article>`).join('');
+
+const bud=[
+ ["Comida no Uruguai (27/12 a 1º/01)",11000,13200],
+ ["Passeios e ingressos",1650,2600],
+ ["Combustível e pedágios no Uruguai",1700,2100],
+ ["Combustível e pedágios no Brasil",1700,1900],
+ ["Hotéis na estrada (2 noites)",1000,1600],
+ ["Comida na estrada",1200,1500],
+ ["Carta Verde e seguro viagem",450,900],
+ ["Reserva de 10%",1900,2400]
+];
+const mx=Math.max(...bud.map(b=>b[2]));
+const f=n=>'R$ '+n.toLocaleString('pt-BR');
+document.getElementById('bud').innerHTML=bud.map(b=>`<tr><td>${b[0]}<div class="bar" style="width:${(b[2]/mx*100).toFixed(1)}%"></div></td><td class="n">${f(b[1])} a ${f(b[2])}</td></tr>`).join('')+`<tr class="tot"><td>Total</td><td class="n">${f(bud.reduce((a,b)=>a+b[1],0))} a ${f(bud.reduce((a,b)=>a+b[2],0))}</td></tr>`;
+
+const items=["CNH de quem vai dirigir","CRLV do carro impresso","Carta Verde impressa","Procuração em cartório, se o carro não estiver no nome do motorista","RG emitido há menos de 10 anos ou passaporte de todos os 5","Seguro viagem para a família","Revisão do carro, pneus e estepe","Triângulo e kit de emergência","Pesos uruguaios em dinheiro para pedágios","Reserva da vinícola, perguntando sobre os adolescentes","Reserva no La Perdiz","Lanche para a estrada no Natal"];
+let st={};try{st=JSON.parse(localStorage.getItem('uy-chk')||'{}')}catch(e){}
+const ck=document.getElementById('chk');
+const render=()=>{ck.innerHTML=items.map((t,i)=>`<li><label><input type="checkbox" id="c${i}" ${st[i]?'checked':''}><span>${t}</span></label></li>`).join('')};
+render();
+ck.addEventListener('change',e=>{const i=e.target.id.slice(1);st[i]=e.target.checked;try{localStorage.setItem('uy-chk',JSON.stringify(st))}catch(err){}});
+document.getElementById('reset').addEventListener('click',()=>{st={};try{localStorage.removeItem('uy-chk')}catch(err){}render()});
+}
+</script>
+</body>
+</html>
