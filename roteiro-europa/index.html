@@ -53,6 +53,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .dt b{display:block;font-size:44px;font-weight:800}
 .dt span{font-size:17px;color:var(--soft);font-weight:600}
 .day h3{margin-bottom:4px}
+.ctry{padding:26px 0 8px}
+.ctry:first-child{padding-top:0}
+.ctry h3{font-size:clamp(24px,3vw,30px);display:inline-block;border-bottom:4px solid var(--gold);padding-bottom:2px}
 .meta{display:inline-block;font-weight:600;font-size:14px;background:var(--seat);border-radius:6px;padding:2px 8px;margin-bottom:8px}
 .sl{list-style:none;margin:6px 0 0;padding:0}
 .sl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;padding:3px 0}
@@ -141,17 +144,22 @@ footer{font-size:13px;color:var(--soft)}
 <symbol id="i-gotico" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 104h160v16H0z" fill="#7d7468"/><path d="M48 104V54h64v50z" fill="#b59e84"/><path d="M58 54V26l6-14 6 14v28zM90 54V26l6-14 6 14v28z" fill="#a38c72"/><path d="M70 104V78q10-16 20 0v26z" fill="#5b4a3a"/><circle cx="80" cy="64" r="7" fill="#f2b705" opacity=".8"/><path d="M0 40l60 20" stroke="#13202e" stroke-width="1.5"/><rect x="20" y="42" width="10" height="9" rx="2" fill="#c8312b"/><path d="M118 104V70h30v34z" fill="#c4b39b"/><path d="M14 104V80h26v24z" fill="#c4b39b"/></symbol>
 <symbol id="i-tibidabo" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 120V70q50-50 100-14t60 4v60z" fill="#5e8a4c"/><path d="M58 50V30h16v20z" fill="#efe6d6"/><path d="M62 30V18h8v12z" fill="#d4c3a6"/><path d="M66 18V8" stroke="#f2b705" stroke-width="3"/><circle cx="96" cy="50" r="10" fill="none" stroke="#c8312b" stroke-width="3"/><path d="M96 40v20M86 50h20" stroke="#c8312b" stroke-width="1.5"/><path d="M0 120V96h160v24z" fill="#1f5fa8"/><path d="M18 106h124" stroke="#f2b705" stroke-width="3"/><path d="M110 96q20-14 40 0" fill="#1a4c88"/></symbol>
 <symbol id="i-trem" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 72q50-16 90-6t70-4v58H0z" fill="#d8b27c"/><path d="M0 98h160v6H0z" fill="#6f7a86"/><path d="M0 104h160" stroke="#3a4450" stroke-width="3" stroke-dasharray="6 8"/><path d="M14 94V70q0-8 10-8h100q24 0 30 20v12z" fill="#fff"/><path d="M20 70h86v10H20z" fill="#13202e"/><path d="M130 72q14 2 20 12h-20z" fill="#13202e"/><path d="M14 86h140" stroke="#c8312b" stroke-width="4"/><circle cx="126" cy="26" r="11" fill="#f2b705"/></symbol>
+<symbol id="i-oceano" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 84h160v36H0z" fill="#2a6cb5"/><path d="M0 92q40-6 80 0t80 0" stroke="#a9d4f2" stroke-width="2" fill="none"/><path d="M26 84V58h56v26z" fill="#d9dde3"/><path d="M30 58l10-12h28l10 12z" fill="#9aa6b2"/><path d="M34 66h40v10H34z" fill="#7fb6e0"/><path d="M0 30L160 54" stroke="#13202e" stroke-width="1.5"/><rect x="104" y="44" width="12" height="10" rx="2" fill="#c8312b"/><path d="M110 40v4" stroke="#13202e" stroke-width="1.5"/><path d="M124 84V20l4-8 4 8v64z" fill="#f2f2f2"/><path d="M124 84l-14 0 14-30zM132 84h14l-14-30z" fill="#e2e6ea"/></symbol>
+<symbol id="i-belem" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 88h160v32H0z" fill="#3f7cb8"/><path d="M0 96q40-5 80 0t80 0" stroke="#a9d4f2" stroke-width="2" fill="none"/><path d="M60 92V40h40v52z" fill="#efe6d4"/><path d="M68 40V22h24v18z" fill="#e3d6bd"/><path d="M66 22h28l-2-6H68z" fill="#cdbb9a"/><g fill="#cdbb9a"><path d="M58 40h6v-6h-6zM96 40h6v-6h-6zM66 22h4v-4h-4zM90 22h4v-4h-4z"/></g><path d="M74 92V76q6-8 12 0v16zM70 54h6v10h-6zM84 54h6v10h-6z" fill="#8a7658"/><path d="M40 92h80v6H40z" fill="#cdbb9a"/></symbol>
+<symbol id="i-eletrico" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 40h40v60H0zM120 34h40v66h-40z" fill="#f1d9b6"/><path d="M0 40h40l-20-12zM120 34h40l-20-12z" fill="#c4562f"/><path d="M6 50h8v10H6zM24 50h8v10h-8zM128 46h8v10h-8zM146 46h8v10h-8z" fill="#3a6fa0"/><path d="M0 100h160v20H0z" fill="#8a8f96"/><path d="M0 108h160" stroke="#5c6168" stroke-width="2"/><path d="M40 98V58q0-6 6-6h68q6 0 6 6v40z" fill="#f2b705"/><path d="M46 60h14v14H46zM64 60h14v14H64zM82 60h14v14H82zM100 60h14v14h-14z" fill="#cfe9fb"/><path d="M40 82h80" stroke="#fff" stroke-width="3"/><path d="M80 52V36l14-8" stroke="#13202e" stroke-width="2" fill="none"/><text x="104" y="94" font-size="10" font-family="sans-serif" font-weight="700" fill="#13202e">28</text><circle cx="56" cy="100" r="5" fill="#13202e"/><circle cx="104" cy="100" r="5" fill="#13202e"/></symbol>
+<symbol id="i-evora" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 92q40-14 80-6t80-4v38H0z" fill="#b4a06a"/><path d="M0 104q60-10 160 0v16H0z" fill="#8f7e4f"/><g fill="#efe9dc"><path d="M14 92V70h10v22zM30 92V58h8v34zM46 92V70h10v22z"/></g><path d="M10 58h50l-6-8H16z" fill="#c9b07a"/><g fill="#efe9dc"><path d="M84 92V50h56v42z"/><path d="M84 50v-8h8v8zM100 50v-8h8v8zM116 50v-8h8v8zM132 50v-8h8v8z"/></g><path d="M104 92V74q8-10 16 0v18z" fill="#8a7658"/><path d="M118 50V26h12v24z" fill="#e3dccb"/><path d="M118 26v-6h4v6zM126 26v-6h4v6z" fill="#e3dccb"/></symbol>
+<symbol id="i-madrid" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 96h160v24H0z" fill="#7a8a5e"/><path d="M20 96V46h120v50z" fill="#efe6d4"/><path d="M14 46h132v-8H14z" fill="#d4c3a6"/><path d="M56 38h48v-10H56z" fill="#d4c3a6"/><path d="M72 28q8-14 16 0z" fill="#c9a47a"/><g fill="#8a7658"><path d="M66 96V68q14-20 28 0v28z"/><path d="M30 96V74q7-10 14 0v22zM116 96V74q7-10 14 0v22z"/></g><g fill="#e3d6bd"><path d="M50 96V46h6v50zM104 96V46h6v50z"/></g><circle cx="132" cy="22" r="10" fill="#f2b705"/></symbol>
 <symbol id="i-fatima" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 100h160v20H0z" fill="#e8e1d2"/><path d="M50 100V56h60v44z" fill="#fbf8f1"/><path d="M74 56V22h12v34z" fill="#f3eee3"/><path d="M80 22V8M74 14h12" stroke="#13202e" stroke-width="2.5"/><path d="M58 100V76q6-10 12 0v24zM90 100V76q6-10 12 0v24z" fill="#cbbfa6"/><path d="M10 100V62h40v38zM110 100V62h40v38z" fill="#efe9dc"/><path d="M10 62h40M110 62h40" stroke="#cbbfa6" stroke-width="3"/><circle cx="80" cy="34" r="5" fill="#1f5fa8"/></symbol>
 </defs>
 </svg>
 
 <header class="band top">
 <div class="wrap">
-<h1>Viagem Europa: Barcelona, Andorra e Portugal</h1>
-<p>Base em Sant Cugat, com os amigos e de carro: Gaudí, Montserrat, um dia de neve em Grandvalira e Barcelona a pé, de 15 a 21 de fevereiro de 2027. Depois, trem para Madrid. Abaixo também está tudo o que precisa de ingresso, em Portugal e na Espanha.</p>
+<h1>Viagem Europa: Portugal, Barcelona e Madrid</h1>
+<p>De 11 a 22 de fevereiro de 2027. Em Portugal, Lisboa é a base, com bate-voltas a Fátima, a Évora e a Monsaraz. Em Barcelona, a base é Sant Cugat, com os amigos e de carro: Gaudí, Montserrat, um dia de neve em Andorra e a cidade a pé. No fim, uma noite em Madrid e o voo de volta. Abaixo também está tudo o que precisa de ingresso.</p>
 <div class="figs">
-<div class="fg"><b>7 dias</b><span>em Barcelona e região</span></div>
-<div class="fg"><b>1 noite</b><span>em Andorra, para esquiar</span></div>
+<div class="fg"><b>12 dias</b><span>de 11 a 22/02/2027</span></div>
+<div class="fg"><b>5 + 6 + 1</b><span>dias em Portugal, Barcelona e Madrid</span></div>
 <div class="fg"><b>3 ingressos</b><span>para comprar já</span></div>
 <div class="fg"><b>≈ €191</b><span>de ingressos com preço fixo, por pessoa</span></div>
 </div>
@@ -189,7 +197,7 @@ footer{font-size:13px;color:var(--soft)}
 <div class="wrap">
 <h2>A rota em paradas</h2>
 <ol class="stops" id="stops"></ol>
-<p class="note" style="margin-top:14px">Vocês ficam em duas casas em Sant Cugat, a uns 5 km uma da outra, por isso o carro faz sentido. Amarelo marca os pontos altos da semana. Azul-claro é o trecho de neve.</p>
+<p class="note" style="margin-top:14px">Em Portugal, todas as noites são no Empire Lisbon Hotel, e o carro é alugado só por 48 horas, para Fátima e o Alentejo. Em Barcelona, os dois casais ficam em casas em Sant Cugat, a uns 5 km uma da outra, por isso o carro faz sentido a semana toda. Amarelo marca os pontos altos. Azul-claro é o trecho de neve.</p>
 </div>
 </section>
 
@@ -238,10 +246,10 @@ footer{font-size:13px;color:var(--soft)}
 <section class="band" id="portugal">
 <div class="wrap">
 <h2>Ingressos: Portugal</h2>
-<p class="lede">Os dias em Portugal não estavam detalhados nesta conversa, então aqui fica só o que se paga em cada lugar.</p>
+<p class="lede">Jerónimos, Torre de Belém, Oceanário e Castelo de São Jorge são os que vale garantir antes. O resto se compra perto da data ou no local.</p>
 <div class="scroll"><table class="tk stack"><thead><tr><th>Atração</th><th>Preço por pessoa</th><th>Situação</th><th>O que fazer</th></tr></thead><tbody id="tpt"></tbody></table></div>
 <h3 class="sub">Portugal que não exige ingresso</h3>
-<ul class="free"><li>Centro Vasco da Gama</li><li>Bairros históricos e mirantes de Lisboa</li><li>Igreja dos Jerónimos (o claustro é pago)</li><li>Santuário e missa de Fátima</li><li>Casas dos pastorinhos, Valinhos e Loca do Anjo</li><li>Templo Romano de Évora</li><li>Igreja de São Francisco, em Évora</li><li>Vila, muralhas e castelo de Monsaraz</li><li>Praias, falésias e mirantes do Algarve, como Ponta da Piedade e Algar Seco</li></ul>
+<ul class="free"><li>Centro Vasco da Gama</li><li>Bairros históricos e mirantes de Lisboa</li><li>Igreja dos Jerónimos (o claustro é pago)</li><li>Santuário e missa de Fátima</li><li>Casas dos pastorinhos, Valinhos e Loca do Anjo</li><li>Igreja Paroquial de Fátima e Via Sacra</li><li>Templo Romano, Praça do Giraldo e Jardim de Diana, em Évora</li><li>Igreja de São Francisco, em Évora</li><li>Vila, muralhas e castelo de Monsaraz</li><li>Padrão dos Descobrimentos por fora</li><li>Praça do Comércio, Rua Augusta, Rossio e Largo do Carmo</li></ul>
 <p class="note">O elétrico 28 e os demais transportes de Lisboa são pagos, mas não têm reserva: use o bilhete avulso ou o cartão de 24 horas.</p>
 </div>
 </section>
@@ -250,17 +258,16 @@ footer{font-size:13px;color:var(--soft)}
 <div class="wrap fat">
 <div>
 <h2>Fátima, com o Museu de Cera</h2>
-<p class="lede" style="margin:0 0 16px">O Museu de Cera que você visitou em 2001 continua funcionando, perto do Santuário. Ele não é o Museu do Santuário: são duas atrações diferentes. Se o horário apertar, fiquem com o de cera.</p>
+<p class="lede" style="margin:0 0 16px">Sábado, 13/02, é dia da peregrinação mensal, e o Santuário já publicou a programação. O Museu de Cera que você visitou em 2001 continua funcionando, perto do Santuário. Ele não é o Museu do Santuário: são duas atrações diferentes. Se o horário apertar, fiquem com o de cera.</p>
 <ol class="flow">
-<li>Santuário e Capelinha das Aparições</li>
-<li>Basílicas e túmulos dos pastorinhos</li>
-<li>Missa</li>
-<li class="hl"><b>Museu de Cera de Fátima</b>, de 35 a 45 minutos</li>
-<li>Almoço</li>
-<li>Aljustrel: casas de Lúcia, Francisco e Jacinta</li>
-<li>Poço do Arneiro</li>
-<li>Valinhos</li>
-<li>Loca do Anjo e trecho da Via-Sacra</li>
+<li><b>9h</b> Santuário: Basílica do Rosário, túmulos dos pastorinhos, Capelinha e Basílica da Santíssima Trindade</li>
+<li><b>10h</b> Rosário na Capelinha das Aparições</li>
+<li><b>11h</b> Missa na Basílica da Santíssima Trindade</li>
+<li class="hl"><b>12h</b> Museu de Cera de Fátima, de 35 a 45 minutos</li>
+<li><b>13h</b> Almoço</li>
+<li><b>14h30</b> Igreja Paroquial e Aljustrel: casas de Lúcia, de Francisco e Jacinta, e Poço do Arneiro</li>
+<li><b>15h30</b> Valinhos, Loca do Cabeço e parte da Via Sacra</li>
+<li><b>17h30</b> Volta a Lisboa</li>
 </ol>
 </div>
 <div class="card">
@@ -306,7 +313,14 @@ footer{font-size:13px;color:var(--soft)}
 <p style="font-size:14px;color:var(--soft)">As marcações ficam salvas só neste aparelho.</p>
 </div>
 <div>
-<h2>Carro e neve</h2>
+<h2>Carro em Portugal</h2>
+<ul style="padding-left:1.1em;margin:0 0 24px">
+<li><b>Só 48 horas:</b> retirada no aeroporto no sábado, 13/02, às 7h, e devolução no aeroporto no domingo, 14/02, entre 20h30 e 21h.</li>
+<li><b>Via Verde:</b> peçam o dispositivo de pedágio automático na reserva.</li>
+<li><b>Na noite de sábado,</b> o carro fica em estacionamento pago perto do hotel.</li>
+<li><b>Em Lisboa,</b> nos outros dias, metrô, bonde, Bolt e Uber.</li>
+</ul>
+<h2>Carro e neve em Barcelona</h2>
 <ul style="padding-left:1.1em;margin:0">
 <li><b>Modelo:</b> para quatro adultos com malas, VW Caddy ou Peugeot 5008. O Cupra Terramar serve, mas fica apertado com quatro malas grandes.</li>
 <li><b>Retirada e devolução:</b> retirar no aeroporto e devolver em Barcelona Sants. Mesmo com taxa, economiza tempo no dia 21.</li>
@@ -326,7 +340,9 @@ footer{font-size:13px;color:var(--soft)}
 <div><b>Emergência na Espanha, em Portugal e em Andorra</b>112</div>
 <div><b>Bilheterias oficiais</b><a href="https://sagradafamilia.org">sagradafamilia.org</a> · <a href="https://parkguell.barcelona">parkguell.barcelona</a> · <a href="https://www.casabatllo.es">casabatllo.es</a></div>
 <div><b>Neve e Montserrat</b><a href="https://www.grandvalira.com">grandvalira.com</a> · <a href="https://www.montserratvisita.com">montserratvisita.com</a></div>
-<div><b>Portugal</b><a href="https://www.oceanario.pt">oceanario.pt</a> · <a href="https://castelodesaojorge.pt">castelodesaojorge.pt</a> · <a href="https://www.museusemonumentos.pt">museusemonumentos.pt</a></div>
+<div><b>Hotel em Lisboa</b>Empire Lisbon Hotel, em Arroios, de 11 a 15/02</div>
+<div><b>Lisboa</b><a href="https://www.oceanario.pt">oceanario.pt</a> · <a href="https://castelodesaojorge.pt">castelodesaojorge.pt</a> · <a href="https://www.museusemonumentos.pt">museusemonumentos.pt</a></div>
+<div><b>Fátima e Évora</b><a href="https://www.fatima.pt">fatima.pt</a> · <a href="https://mucefa.pt">mucefa.pt</a> · <a href="https://igrejadesaofrancisco.pt">igrejadesaofrancisco.pt</a></div>
 <div><b>Elevador de Santa Justa</b>Acompanhem a reabertura em <a href="https://www.carris.pt">carris.pt</a></div>
 </div>
 </div>
@@ -334,14 +350,17 @@ footer{font-size:13px;color:var(--soft)}
 
 <footer class="band">
 <div class="wrap">
-<p>Organizado a partir da conversa "Viagem Europa", com horários, preços e situação de venda conferidos nas bilheterias oficiais em 06/12/2026. A conversa traz o roteiro de Barcelona e a lista de ingressos. O dia a dia em Portugal e em Madrid não estava nela. Confirmem cada compra perto da data.</p>
+<p>Organizado a partir da conversa "Viagem Europa": o roteiro definitivo de Portugal, o de Barcelona com Montserrat e Andorra, o domingo em Madrid e a consulta às bilheterias oficiais feita em 06/12/2026. O plano de Madrid foi ajustado ao trem das 14h, que entrou depois na conversa. Confirmem cada compra perto da data.</p>
 </div>
 </footer>
 
 <script>
 {
 const stops=[
- ["Aeroporto de Barcelona","chegada 15/02",""],
+ ["Lisboa","base de 11 a 15/02",""],
+ ["Fátima","13/02, dia da peregrinação","star"],
+ ["Évora e Monsaraz","14/02","star"],
+ ["Aeroporto de Barcelona","voo na noite de 15/02",""],
  ["Sant Cugat","base do grupo",""],
  ["Sagrada Família","16/02 às 9h","star"],
  ["Montserrat","17/02 de manhã","star"],
@@ -349,20 +368,26 @@ const stops=[
  ["Grandvalira","esqui em 18/02","snow star"],
  ["Barcelona a pé","19 e 20/02",""],
  ["Barcelona Sants","devolução do carro",""],
- ["Madrid","trem em 21/02","star"]
+ ["Madrid","21/02, voo em 22/02","star"]
 ];
 document.getElementById('stops').innerHTML=stops.map(s=>`<li class="${s[2]}"><b>${s[0]}</b><small>${s[1]}</small></li>`).join('');
 
 const days=[
- {d:"15",w:"seg · fev",t:"Chegada e Sant Cugat",m:"dia leve",i:"aviao",s:[["","Retirada do carro no aeroporto."],["","Encontro com os amigos e ida para Sant Cugat."],["","Só jantar e descanso."]],tip:"Na locadora, confirmem a devolução em Barcelona Sants e a autorização para Andorra."},
- {d:"16",w:"ter · fev",t:"O grande dia de Gaudí",m:"carro num estacionamento o dia todo",i:"gaudi",s:[["9h","<b>Sagrada Família</b>, primeiro horário. Reservem de 1h30 a 2h. A torre é opcional, caso alguém não goste de escada ou altura."],["11h15","<b>Hospital de Sant Pau</b>, a 10 minutos a pé: parte externa e a avenida Gaudí. O interior fica opcional."],["13h30","Almoço rápido em Gràcia e <b>Park Güell</b>, por cerca de 2 horas."],["16h45","<b>Casa Batlló</b> por dentro, cerca de 1h15. Depois, Passeig de Gràcia, fachada de <b>La Pedrera</b> e jantar no Eixample."]],tip:"Casa Batlló por dentro e La Pedrera só por fora. As duas por dentro no mesmo dia ficam repetitivas e caras."},
+ {c:"Portugal · base em Lisboa",d:"11",w:"qui · fev",t:"Chegada, azulejos e Parque das Nações",m:"metrô, Bolt ou táxi",i:"oceano",s:[["Manhã","Chegada a Lisboa, imigração e malas no <b>Empire Lisbon Hotel</b>. Almoço perto do hotel."],["13h30","<b>Museu Nacional do Azulejo</b>, cerca de 1h30, no antigo Convento da Madre de Deus. Vão de Bolt, Uber ou táxi."],["15h30","<b>Parque das Nações</b>: Oceanário das 16h às 18h30, caminhada pela orla, teleférico se o tempo ajudar."],["19h","Jantar no <b>Centro Vasco da Gama</b> ou no Parque das Nações."]],tip:"O Museu do Azulejo está fechado para obras, sem data de reabertura. Se continuar assim em fevereiro, usem a tarde para o Parque das Nações com calma. Se o voo atrasar, o Oceanário segura melhor: abre até 20h, com última entrada às 19h."},
+ {d:"12",w:"sex · fev",t:"Belém e centro de Lisboa",m:"Jerónimos e Torre fecham às segundas",i:"belem",s:[["9h30","<b>Mosteiro dos Jerónimos</b>, cerca de 1h30: claustro, Igreja de Santa Maria de Belém, túmulos de Vasco da Gama e Camões, portal sul."],["11h","<b>Pastéis de Belém</b>. Se estiver cheio, comprem no balcão."],["11h30","<b>Padrão dos Descobrimentos</b> e caminhada pela margem do Tejo. Subam ao mirante só se não houver fila."],["12h30","Almoço em Belém."],["14h","<b>Torre de Belém</b>, com horário marcado. A escada é estreita e a circulação é controlada."],["Tarde","Praça do Comércio, Arco e Rua Augusta, Rossio, Praça da Figueira, Elevador de Santa Justa, Largo do Carmo e ruínas do Convento do Carmo. Jantar no Chiado."]],tip:"O Elevador de Santa Justa segue fechado, sem data. Se continuar assim, vejam a estrutura pela Rua do Ouro e subam a pé pelo Chiado até o Largo do Carmo, que dá na passarela de cima. Não vale pagar ônibus panorâmico: metrô, bonde e Bolt são mais rápidos."},
+ {d:"13",w:"sáb · fev",t:"Fátima completa",m:"≈ 1h30 de carro cada trecho",i:"fatima",s:[["7h","Retirada do carro, de preferência no aeroporto, com Via Verde."],["7h30","Saída de Lisboa."],["9h","<b>Santuário</b>: Basílica de Nossa Senhora do Rosário, túmulos de Lúcia, Francisco e Jacinta, Capelinha das Aparições, recinto e Basílica da Santíssima Trindade."],["10h","<b>Rosário na Capelinha</b>, da peregrinação mensal do dia 13."],["11h","<b>Missa</b> na Basílica da Santíssima Trindade."],["12h","<b>Museu de Cera de Fátima</b>, de 35 a 45 minutos. Veja a <a href=\"#fatima\">seção de Fátima</a>."],["13h","Almoço."],["14h30","Igreja Paroquial, onde os pastorinhos foram batizados, e <b>Aljustrel</b>: casas de Lúcia e de Francisco e Jacinta, Poço do Arneiro."],["15h30","<b>Valinhos</b>, <b>Loca do Cabeço</b> e parte da Via Sacra e do Calvário Húngaro."],["17h30","Volta a Lisboa, com chegada perto das 19h. Carro em estacionamento pago perto do hotel."]],tip:"Sem Batalha, Nazaré ou Óbidos: o dia é todo de Fátima, sem pressa. A missa das 11h substitui a das 12h30, que aparecia no plano anterior."},
+ {d:"14",w:"dom · fev",t:"Évora e Monsaraz",m:"≈ 1h30 até Évora · 50 min até Monsaraz",i:"evora",s:[["7h30","Saída de Lisboa."],["9h","<b>Igreja de São Francisco</b>: Capela dos Ossos, Núcleo de Arte Sacra, Sala do Capítulo, terraço e <b>Coleção de Presépios Canha da Silva</b>. Tudo no mesmo bilhete, de 1h a 1h15."],["10h30","Centro de Évora a pé: Praça do Giraldo, Igreja de Santo Antão por fora, Rua Cinco de Outubro, <b>Sé</b> (subam ao terraço), <b>Templo Romano</b>, Jardim de Diana e muralhas."],["12h45","Almoço alentejano: açorda, migas com porco, ensopado de borrego, carne de porco à alentejana e sericaia."],["14h15","Saída para Monsaraz."],["15h15","<b>Monsaraz</b>, carro fora das muralhas: Porta da Vila, Rua Direita, Igreja Matriz, pelourinho, Paços de Audiência, castelo, praça de armas e mirantes sobre o Alqueva e a Espanha."],["17h45","Volta a Lisboa, perto das 20h. Devolução do carro no aeroporto entre 20h30 e 21h."]],tip:"Em fevereiro o sol se põe pouco depois das 18h. A exposição \"Presépios Botânicos\", de Monsaraz, termina em 31/01, mas a coleção de presépios que vocês querem é a de Évora."},
+ {d:"15",w:"seg · fev",t:"Bonde 28, Castelo e Alfama · voo para Barcelona",m:"voo à noite",i:"eletrico",s:[["8h","<b>Bonde 28</b> saindo de Martim Moniz, cedo, até Graça ou Portas do Sol. Não precisa ir até Campo de Ourique."],["8h45","Miradouro da Graça e caminhada até o Castelo."],["9h30","<b>Castelo de São Jorge</b>, cerca de 1h30. Abre das 9h às 18h."],["11h","<b>Alfama</b> descendo: Miradouro de Santa Luzia, Portas do Sol, São Vicente de Fora por fora, Sé, Casa dos Bicos e Praça do Comércio."],["13h","Almoço na Baixa ou em Alfama. À tarde, Largo do Carmo e Santa Justa, se ficou faltando, Chiado e lembranças."],["Noite","Sair do hotel 3 horas antes do voo. Em Barcelona, retirada do carro no aeroporto e ida para Sant Cugat."]],tip:"Esta parte ficou na segunda porque Jerónimos, Torre e Museu do Azulejo fecham às segundas e já terão sido visitados. Na locadora de Barcelona, confirmem a retirada à noite, a devolução em Sants e a autorização para Andorra."},
+ {c:"Barcelona · base em Sant Cugat",d:"16",w:"ter · fev",t:"O grande dia de Gaudí",m:"carro num estacionamento o dia todo",i:"gaudi",s:[["9h","<b>Sagrada Família</b>, primeiro horário. Reservem de 1h30 a 2h. A torre é opcional, caso alguém não goste de escada ou altura."],["11h15","<b>Hospital de Sant Pau</b>, a 10 minutos a pé: parte externa e a avenida Gaudí. O interior fica opcional."],["13h30","Almoço rápido em Gràcia e <b>Park Güell</b>, por cerca de 2 horas."],["16h45","<b>Casa Batlló</b> por dentro, cerca de 1h15. Depois, Passeig de Gràcia, fachada de <b>La Pedrera</b> e jantar no Eixample."]],tip:"Casa Batlló por dentro e La Pedrera só por fora. As duas por dentro no mesmo dia ficam repetitivas e caras."},
  {d:"17",w:"qua · fev",t:"Montserrat e subida para Andorra",m:"≈ 1 h + 2h30 a 3 h de estrada",i:"montserrat",s:[["7h","Saída de Sant Cugat."],["8h","<b>Montserrat</b>: basílica, a <b>Moreneta</b>, praça e mirantes, funicular de Sant Joan e uma caminhada curta com vista."],["12h30","Almoço antes de pegar a estrada."],["13h","Saída para Andorra."],["16h30","Chegada a <b>El Tarter</b>, ou Canillo se todos forem iniciantes. Check-in, retirada e ajuste dos equipamentos, conferência do forfait e jantar cedo."]],tip:"O funicular de Sant Joan volta a funcionar em 12/02. O da Santa Cova fica fechado até 19/03, e não dá tempo de ir a pé. Com tempo ruim e sem vista, troquem Sant Joan pelo Museu de Montserrat."},
  {d:"18",w:"qui · fev",t:"Esqui em Grandvalira",m:"volta: saída 17h, chegada 20h30–21h30",i:"neve",s:[["7h30","Café da manhã."],["8h15","Chegada à base."],["9h","Início do esqui. Quem nunca esquiou faz aula de manhã."],["12h30","Almoço."],["16h","Encerramento entre 16h e 16h30."],["17h","Volta para Sant Cugat."]],tip:"Pistas abertas normalmente das 9h às 17h, na temporada de 4/12 a 4/04. Sem aula, o primeiro dia costuma ir embora tentando aprender a parar."},
  {d:"19",w:"sex · fev",t:"Montjuïc e Barcelona histórica",m:"carro perto da Plaça d'Espanya",i:"gotico",s:[["9h","<b>Montjuïc</b>, cerca de 3 horas: teleférico, castelo, mirantes do porto, área olímpica, vista do MNAC e escadarias da Plaça d'Espanya."],["12h30","Plaça Catalunya, <b>La Rambla</b> e almoço perto da <b>Boqueria</b>, longe dos balcões virados para a Rambla."],["14h30","<b>Bairro Gótico</b>: Catedral, Carrer del Bisbe, Plaça Sant Jaume, bairro judeu e Plaça Reial."],["16h30","<b>El Born e Ciutadella</b>: Santa Maria del Mar, ruas do Born, parque, Cascata Monumental e Arc de Triomf."]],tip:"Jantar no Born ou na Barceloneta. Em fevereiro, a Barceloneta é o primeiro corte se o dia atrasar."},
  {d:"20",w:"sáb · fev",t:"Tibidabo e Camp Nou",m:"plano sem jogo",i:"tibidabo",s:[["9h30","Saída para o Tibidabo."],["10h","Templo, mirantes e Área Panorâmica, que em fevereiro abre nos fins de semana."],["13h","Almoço."],["14h30","<b>Camp Nou</b>, até umas 16h30."],["17h","Port Vell, Barceloneta ou compras, e jantar de despedida."]],tip:"Se o jogo cair no sábado, o dia muda. Vejam o quadro <a href=\"#espanha\">Barcelona x Levante</a>."},
- {d:"21",w:"dom · fev",t:"Trem para Madrid",m:"trem perto das 14h",i:"trem",s:[["8h30","Café da manhã."],["10h","Fechar as malas."],["10h30","Saída das casas."],["11h30","Devolução do carro em <b>Barcelona Sants</b>."],["12h","Almoço rápido na estação."],["14h","Trem para Madrid."]]}
+ {c:"Madrid",d:"21",w:"dom · fev",t:"Trem para Madrid e domingo à noite",m:"trem perto das 14h",i:"trem",s:[["8h30","Café da manhã."],["10h","Fechar as malas."],["10h30","Saída das casas."],["11h30","Devolução do carro em <b>Barcelona Sants</b>."],["12h","Almoço rápido na estação."],["14h","Trem para Madrid-Atocha."],["Fim da tarde","Malas no hotel. Se der tempo, <b>Museu do Prado</b>, que no domingo abre até 19h e é gratuito nas duas últimas horas, mas costuma ter fila. Ou Parque do Retiro e Puerta de Alcalá."],["Noite","Cibeles, Gran Vía, Puerta del Sol e Plaza Mayor. Jantar em Las Letras ou na Plaza de Santa Ana, e cedo para o hotel."]],tip:"O Palácio Real fecha às 16h aos domingos no inverno, então não dá tempo com o trem das 14h. Ele só caberia com um trem que chegue a Atocha até umas 12h30."},
+ {d:"22",w:"seg · fev",t:"Voo de volta ao Brasil",m:"voo às 10h",i:"aviao",s:[["6h15","Saída do hotel entre 6h15 e 6h30, com as malas para despachar."],["10h","Voo para o Brasil."]]}
 ];
-document.getElementById('days').innerHTML=days.map(x=>`<li class="day"><div class="dt"><b>${x.d}</b><span>${x.w}</span></div><div><h3>${x.t}</h3><span class="meta">${x.m}</span><ul class="sl">${x.s.map(s=>`<li><b>${s[0]||'·'}</b><span>${s[1]}</span></li>`).join('')}</ul>${x.tip?`<div class="tip">${x.tip}</div>`:''}</div><svg class="ill" viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#i-${x.i}"/></svg></li>`).join('');
+let lastC='';
+document.getElementById('days').innerHTML=days.map(x=>(x.c&&x.c!==lastC?(lastC=x.c,`<li class="ctry"><h3>${x.c}</h3></li>`):'')+`<li class="day"><div class="dt"><b>${x.d}</b><span>${x.w}</span></div><div><h3>${x.t}</h3><span class="meta">${x.m}</span><ul class="sl">${x.s.map(s=>`<li><b>${s[0]||'·'}</b><span>${s[1]}</span></li>`).join('')}</ul>${x.tip?`<div class="tip">${x.tip}</div>`:''}</div><svg class="ill" viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#i-${x.i}"/></svg></li>`).join('');
 
 const S={ok:["s-ok","À venda"],hold:["s-ok","À venda, mas esperar"],w:["s-w","Aguardar"],loc:["s-loc","No local"],no:["s-no","Não comprar"],off:["s-off","Fechado"]};
 const row=r=>`<tr><td><b>${r[0]}</b>${r[1]?`<br><small>${r[1]}</small>`:''}</td><td class="p">${r[2]}</td><td><span class="st ${S[r[3]][0]}">${S[r[3]][1]}</span></td><td>${r[4]}</td></tr>`;
@@ -383,17 +408,19 @@ const es=[
  ["Barcelona x Levante","20 ou 21/02","varia","w","Ingresso comum ainda indefinido. Só o VIP aparece à venda."]
 ];
 const pt=[
- ["Oceanário + Telecabine","Lisboa, Parque das Nações","€33,90","ok","Melhor que o avulso (€25,50 + €9,50). Comprar quando o dia estiver fechado. A Telecabine funciona das 11h às 18h."],
- ["Castelo de São Jorge","Lisboa","€17","ok","Venda só pela BOL, a plataforma oficial. Sem urgência."],
- ["Torre de Belém","Lisboa","€15","w","Horários marcados e pouca vaga: comprar no dia em que fevereiro abrir."],
- ["Mosteiro dos Jerónimos","claustro e áreas do mosteiro","€18","w","A igreja é gratuita. Comprar assim que fevereiro abrir."],
- ["Museu de Cera de Fátima","MUCEFA","€10,60","ok","Online ou na bilheteria."],
- ["Museu do Santuário de Fátima","","€3","loc","Opcional, se sobrar tempo."],
- ["Capela dos Ossos + Presépios","Igreja de São Francisco, Évora","€7","loc","Bilhete único no balcão."],
- ["Museu do Fresco + Casa da Inquisição","Monsaraz","€1","loc","Bilhete único."],
- ["Fortaleza de Sagres","Algarve","€10","loc","Só se ficarem no Algarve."],
- ["Elevador de Santa Justa","Lisboa","—","off","Fechado, assim como o miradouro, sem data de reabertura. Ver por fora."],
- ["Museu Nacional do Azulejo","Lisboa","€10","off","Fechado para obras, sem data. Sair do roteiro por enquanto."],
+ ["Oceanário + Telecabine","11/02, Parque das Nações","€33,90","ok","Melhor que o avulso (€25,50 + €9,50). Comprar para o fim da tarde de 11/02, por volta das 16h. A Telecabine funciona das 11h às 18h."],
+ ["Mosteiro dos Jerónimos","12/02, 9h30 · claustro","€18","w","A igreja é gratuita. Comprar assim que fevereiro abrir."],
+ ["Torre de Belém","12/02, 13h45 ou 14h","€15","w","Horários marcados e pouca vaga: comprar no dia em que fevereiro abrir."],
+ ["Castelo de São Jorge","15/02, 9h30","€17","ok","Venda só pela BOL, a plataforma oficial. Pode comprar já, sem pressa."],
+ ["Museu de Cera de Fátima","13/02, depois da missa","€10,60","ok","Online ou na bilheteria."],
+ ["Museu do Santuário de Fátima","13/02","€3","loc","Opcional, se sobrar tempo."],
+ ["Capela dos Ossos + Presépios","14/02, 9h · Igreja de São Francisco","€7","loc","Bilhete único no balcão, inclui a coleção de presépios."],
+ ["Sé de Évora","14/02 · com o terraço","no local","loc","Comprar na hora."],
+ ["Museu do Fresco + Casa da Inquisição","14/02, Monsaraz","€1","loc","Bilhete único. Opcional."],
+ ["Padrão dos Descobrimentos","12/02 · mirante","no local","loc","Por fora é grátis. Subam só se não houver fila."],
+ ["Bonde 28 e transportes","Lisboa","bilhete avulso","loc","Sem reserva. Bilhete na hora ou cartão de 24 horas."],
+ ["Elevador de Santa Justa","12/02","—","off","Fechado, assim como o miradouro, sem data de reabertura. Ver por fora."],
+ ["Museu Nacional do Azulejo","11/02, 13h30","€10","off","Fechado para obras, sem data. Se continuar fechado, sai do dia 11."],
  ["Lisboa Card","","—","no","Com dois lugares fechados e reserva à parte nos outros, não compensa."]
 ];
 document.getElementById('tes').innerHTML=es.map(row).join('');
@@ -408,6 +435,7 @@ document.getElementById('btot').textContent=eu(tot);
 const groups=[
  ["Agora",["Park Güell, 16/02, 13h30 ou 14h","Casa Batlló, 16/02, 16h45 ou 17h","Forfait de Grandvalira, 18/02","Aluguel de equipamento e aula de esqui","Hotel em El Tarter ou Canillo, 17/02","Carro: retirada no aeroporto, devolução em Sants","Carro: autorização para Andorra, seguro, correntes e pneus de inverno por escrito"]],
  ["Quando abrir",["Sagrada Família, 16/02, 9h","Torre de Belém","Mosteiro dos Jerónimos","Montserrat, ingresso de €12"]],
+ ["Portugal",["Carro de 13 a 14/02 (48 horas), retirada no aeroporto às 7h, com Via Verde","Confirmar o horário do voo Lisboa–Barcelona de 15/02","Castelo de São Jorge, 15/02"]],
  ["Depois",["Oceanário + Telecabine","Trem Barcelona–Madrid, 21/02, perto das 14h","Data do Barcelona x Levante","Camp Nou ou ingresso do jogo","Tibidabo"]]
 ];
 let st={};try{st=JSON.parse(localStorage.getItem('eu-chk')||'{}')}catch(e){}
