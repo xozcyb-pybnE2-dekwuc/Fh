@@ -84,6 +84,37 @@ button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-rad
 .ct div{background:var(--card);border-radius:10px;padding:12px 14px}
 .ct b{display:block}
 .ct span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.nye{background:#0b1630;color:#eef4fb;color-scheme:dark}
+.nye h2{color:#fff}
+.nyhead{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:center}
+.nyill{width:100%;height:200px;border-radius:12px;display:block}
+.lead{font-size:17px;max-width:62ch;margin:0}
+.sub{font-size:26px;margin:34px 0 12px;color:var(--sun)}
+.nye .note{color:#b9c8da;font-size:15px;max-width:75ch}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--sun)}
+.tl li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:8px 0 8px 16px}
+.tl li>b{font:800 20px/1.2 "Barlow Condensed",sans-serif;white-space:nowrap;color:#fff}
+.spots,.walks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.spots>div,.wk{background:#14244a;border:1px solid #2a3f6b;border-radius:12px;padding:14px 16px}
+.spots b,.wk>b{font:800 21px/1.1 "Barlow Condensed",sans-serif;color:#fff;display:block}
+.spots p,.wk p{margin:6px 0 0;font-size:15px}
+.wk small{color:var(--sun);font-weight:600;font-size:14px}
+.wk ol{list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:3px solid #3d97d6}
+.wk ol li{position:relative;padding:2px 0;font-size:15px}
+.wk ol li::before{content:"";position:absolute;left:-21px;top:9px;width:11px;height:11px;border-radius:50%;background:#0b1630;border:3px solid #3d97d6}
+.wk ol li:last-child::before{background:var(--sun);border-color:var(--sun)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,44px)}
+.rt{width:100%;border-collapse:collapse;font-size:15px}
+.rt th{text-align:left;color:#b9c8da;font-weight:600;padding:6px;border-bottom:1px solid #2a3f6b}
+.rt td{padding:9px 6px;border-bottom:1px solid #2a3f6b;vertical-align:top}
+.ok,.mb{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;margin-right:4px}
+.ok{background:#2fbf71;color:#04210f}
+.mb{background:#f5b301;color:#1a1200}
+.home{padding-left:1.1em;margin:0}
+.home li{margin:0 0 8px}
+.nye a{color:#9fd3f3}
+@media(max-width:760px){.nyhead,.two{grid-template-columns:minmax(0,1fr)}.nyill{height:150px}}
+@media(max-width:600px){.rt.stack td{padding:3px 0;border:0}.rt.stack tr{border-bottom:1px solid #2a3f6b}.rt.stack td::before{color:#b9c8da;font-size:13px}}
 footer{font-size:13px;color:var(--soft)}
 footer a{color:inherit}
 @media(max-width:760px){.day{grid-template-columns:5.5em minmax(0,1fr)}.ill{grid-column:2;width:100%;max-width:320px;height:120px}.cols{grid-template-columns:minmax(0,1fr)}}
@@ -149,7 +180,7 @@ footer a{color:inherit}
 </svg>
 
 <nav class="scroll" aria-label="Seções">
-<a href="#rota">Rota</a><a href="#dias">Dia a dia</a><a href="#extras">Mais passeios</a><a href="#orcamento">Orçamento</a><a href="#checklist">Checklist</a><a href="#contatos">Contatos</a>
+<a href="#rota">Rota</a><a href="#dias">Dia a dia</a><a href="#reveillon">Réveillon</a><a href="#extras">Mais passeios</a><a href="#orcamento">Orçamento</a><a href="#checklist">Checklist</a><a href="#contatos">Contatos</a>
 </nav>
 
 <section class="band" id="rota">
@@ -164,6 +195,72 @@ footer a{color:inherit}
 <div class="wrap">
 <h2>Dia a dia</h2>
 <ol class="days" id="days"></ol>
+</div>
+</section>
+
+<section class="band nye" id="reveillon">
+<div class="wrap">
+<div class="nyhead">
+<div>
+<h2>A noite de 31/12</h2>
+<p class="lead">Montevidéu <b>não tem uma queima de fogos oficial</b>. Os fogos são soltos pelos moradores, espalhados pela orla, e o melhor lugar para ver é a <b>Rambla de Pocitos e Punta Carretas</b>. Vocês têm duas opções: ceia em casa e depois uma caminhada até a Rambla, ou jantar em um restaurante perto do mar.</p>
+</div>
+<svg class="nyill" viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#i-fogos"/></svg>
+</div>
+
+<h3 class="sub">Como fica o dia</h3>
+<ol class="tl">
+<li><b>12h–17h</b><span><b>Batalha de sidra</b> no Mercado del Puerto: festa de rua tradicional, molhada e barulhenta. Com roupa velha, os adolescentes adoram. Em Ciudad Vieja e no Centro, os escritórios também costumam jogar papéis e calendários pela janela.</span></li>
+<li><b>Até 18h</b><span>Últimas compras. Mercados e lojas fecham mais cedo.</span></li>
+<li><b>20h30</b><span>Ceia em casa ou no restaurante. O pôr do sol é por volta das 20h.</span></li>
+<li><b>23h15</b><span>Saída a pé para a Rambla, com a sidra e os copos.</span></li>
+<li><b>0h</b><span>Brinde e fogos.</span></li>
+<li><b>1h</b><span>Volta a pé. Na madrugada do dia 1º quase não há ônibus nem táxi, e ninguém dirige.</span></li>
+</ol>
+
+<h3 class="sub">Onde ver os fogos</h3>
+<div class="spots">
+<div><b>Rambla e Playa de Pocitos</b><p>É o trecho mais movimentado da orla. Da areia, a curva da praia mostra os fogos de toda a orla. Fica cheio, mas é bem iluminado e seguro.</p></div>
+<div><b>Punta Carretas e o farol</b><p>A ponta tem vista para os dois lados da costa. Fica a poucas quadras do La Perdiz.</p></div>
+<div><b>Punta Gorda (Plaza de la Armada)</b><p>Mirante alto sobre a costa, mais tranquilo. Guias citam o restaurante Hemingway pela vista dos fogos.</p></div>
+<div><b>Varanda ou terraço do prédio</b><p>Os guias locais dizem que a vista mais bonita é do alto, de um prédio perto da Rambla. Vale perguntar ao seu parente se o prédio tem terraço.</p></div>
+</div>
+<p class="note">Os fogos dos moradores diminuíram nos últimos anos e são caseiros, então fiquem um pouco afastados de quem estiver soltando. O grande show oficial com drones da região é em <b>Punta del Este (Playa Mansa)</b>, mas fica a 130 km e não combina com a ceia em Montevidéu.</p>
+
+<div class="two">
+<div>
+<h3 class="sub">Ceia em restaurante</h3>
+<p class="note" style="margin-top:0">Nenhum restaurante divulgou preço para 2026 ainda. Esta tabela mostra o que já foi anunciado. Peça preço e cardápio antes de reservar.</p>
+<div class="scroll"><table class="rt stack">
+<thead><tr><th>Lugar</th><th>Abre em 31/12?</th><th>Contato</th></tr></thead>
+<tbody>
+<tr><td><b>Hilton Garden Inn</b><br>Hotel, cena de fin de año</td><td><span class="ok">Anunciado</span> 20h30</td><td>Site do hotel</td></tr>
+<tr><td><b>NH Montevideo Columbia</b><br>Rambla Gran Bretaña 473, de frente para a baía</td><td><span class="ok">Anunciado</span> 19h30 à 1h</td><td>Folheto Fiestas 2026 da NH</td></tr>
+<tr><td><b>La Otra Parrilla</b><br>Tomás Diago 758, Pocitos, a 3 quadras da Rambla</td><td><span class="mb">Já teve ceia</span> confirmar 2026</td><td>WhatsApp 096 430 364</td></tr>
+<tr><td><b>La Perdiz</b><br>Guipúzcoa 350, Punta Carretas</td><td><span class="mb">Sem informação</span></td><td>+598 2711 8963</td></tr>
+<tr><td><b>Hemingway</b><br>Punta Gorda, vista da orla</td><td><span class="mb">Sem informação</span></td><td>Perguntar</td></tr>
+</tbody></table></div>
+<p class="note">Ceia em hotel costuma custar de US$ 125 a 160 por pessoa, segundo valores de anos anteriores.</p>
+</div>
+<div>
+<h3 class="sub">Ceia em casa</h3>
+<ul class="home">
+<li><b>Encomendar até 28 ou 29/12.</b> Rotisserias e parrillas de bairro vendem pratos de festa para levar. Peçam para retirar no dia 31 até umas 19h, porque à noite quase tudo fecha.</li>
+<li><b>Supermercados</b> como Tienda Inglesa, Disco e Devoto têm seção de rotisseria com pratos prontos. Comprem de manhã no dia 31.</li>
+<li><b>Delivery:</b> no Uruguai o app principal é o <b>PedidosYa</b>. No dia 31, poucos restaurantes atendem à noite, então peçam antes das 20h.</li>
+<li><b>Parrillero:</b> muitos prédios uruguaios têm churrasqueira. Se o do apartamento tiver, um asado em casa sai barato e é bem local.</li>
+<li><b>Cardápio típico uruguaio:</b> vitel toné, lengua a la vinagreta, ensalada rusa, lechón ou asado, pan dulce, garrapiñada e sidra para o brinde.</li>
+</ul>
+</div>
+</div>
+
+<h3 class="sub">Caminhadas depois do jantar</h3>
+<div class="walks">
+<div class="wk"><b>Rambla de Pocitos</b><small>≈ 2 km · 30 min, plano</small><ol><li>Plaza Gomensoro</li><li>Playa de Pocitos</li><li>Kibón</li></ol><p>A melhor opção se o apartamento ficar em Pocitos ou perto, e combina com a ceia no La Otra Parrilla.</p></div>
+<div class="wk"><b>Punta Carretas até o farol</b><small>≈ 1,5 km · 25 min</small><ol><li>La Perdiz (Guipúzcoa)</li><li>Rambla</li><li>Playa Ramírez (vista)</li><li>Farol de Punta Carretas</li></ol><p>Ideal para quem jantar no La Perdiz. Da ponta dá para ver fogos nos dois lados da costa.</p></div>
+<div class="wk"><b>Rambla Sur e a baía</b><small>≈ 1,5 km · 25 min</small><ol><li>NH Columbia</li><li>Rambla Gran Bretaña</li><li>Mirante da baía</li><li>Volta ao hotel</li></ol><p>Para quem cear no NH Columbia. Fiquem na Rambla, bem iluminada, e evitem ruas internas vazias da Ciudad Vieja.</p></div>
+</div>
+<p class="note">Não sei em que bairro fica o apartamento. Escolham a caminhada mais próxima de casa, para voltarem a pé com segurança.</p>
 </div>
 </section>
 
@@ -255,7 +352,7 @@ const days=[
  {d:"28",w:"seg · dez",t:"Punta del Este",m:"≈ 130 km cada trecho",i:"mano",l:["<b>Lapataia</b> em Punta Ballena: fazenda com panquecas de doce de leite e animais. Os horários variam, então confirmem antes.","<b>Casapueblo</b>, a casa-museu branca de Carlos Páez Vilaró, debruçada sobre o mar.","<b>La Mano</b>, na Playa Brava, e a ponta da península, marco do encontro do <b>Rio da Prata com o Atlântico</b>.","Porto, onde costuma haver leões-marinhos, e a Av. Gorlero."],tip:"Se incluírem uma vinícola da região, escolham um motorista que não beba."},
  {d:"29",w:"ter · dez",t:"Colônia do Sacramento",m:"≈ 180 km cada trecho",i:"colonia",l:["<b>Bairro Histórico</b>, patrimônio mundial da UNESCO: Portón de Campo, Calle de los Suspiros e o farol, que tem subida até o topo.","Almoço na orla do Rio da Prata. Do outro lado, a 50 km, fica Buenos Aires.","Na volta, a Plaza de Toros do Real de San Carlos, um pouco fora do centro."]},
  {d:"30",w:"qua · dez",t:"Vinícola e Cerro de Montevidéu",m:"≈ 40 km até Canelones",i:"vinho",l:["De manhã, vinícola em Canelones. A <b>Bouza não aceita menores de 18</b>. Para ir com os adolescentes, perguntem à Marichal, à Castillo Viejo ou à Varela Zarranz. A Juanicó só recebe com agendamento.","À tarde, o <b>Cerro de Montevidéu</b>, o morro que dá nome à cidade, com a Fortaleza General Artigas e vista da baía."]},
- {d:"31",w:"qui · dez",t:"Réveillon",m:"dia leve",i:"fogos",l:["Manhã de praia em Pocitos ou Ramírez.","Façam as compras da ceia cedo, porque os mercados fecham antes do horário normal.","Ceia no apartamento. Perto da meia-noite, caminhem até a Rambla para o brinde e os fogos."],tip:"Nada de carro depois do brinde. No Uruguai a tolerância ao álcool é zero."},
+ {d:"31",w:"qui · dez",t:"Réveillon",m:"dia leve",i:"fogos",l:["Do meio-dia à tarde, a <b>batalha de sidra</b> no Mercado del Puerto. Vão com roupa velha.","Façam as compras da ceia cedo, porque os mercados fecham antes do horário normal.","Ceia no apartamento ou em restaurante. Às 23h15, caminhem até a Rambla para o brinde e os fogos. Os detalhes estão na <a href=\"#reveillon\">seção do Réveillon</a>."],tip:"Nada de carro depois do brinde. No Uruguai a tolerância ao álcool é zero."},
  {d:"1",w:"sex · jan",t:"Descanso",m:"cidade fechada",i:"praia",l:["Muitos restaurantes, museus e lojas fecham. É dia de praia, Rambla e malas.","Abasteçam o carro e deixem tudo pronto para sair cedo."]},
  {d:"2",w:"sáb · jan",t:"Volta por Jaguarão",m:"≈ 550 km até Pelotas",i:"ponte",l:["Ruta 8 pelo interior, passando por Minas e Treinta y Tres.","Saída do Uruguai em <b>Río Branco</b>, com os free shops para as últimas compras.","<b>Ponte Internacional Barão de Mauá</b>, de 1930, sobre o rio Jaguarão.","Pernoite em <b>Pelotas</b>, a terra dos doces, ou em Porto Alegre (≈ 810 km)."]},
  {d:"3",w:"dom · jan",t:"Chegada a Curitiba",m:"≈ 970 km de Pelotas · 710 km de POA",br:1,i:"carro",l:["Caminho de volta pela BR-116 e pela BR-101.","Se acharem o trecho longo, façam paradas a cada 2 horas e revezem o volante."]}
