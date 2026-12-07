@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viagem Europa</title>
+<meta name="claude:search" content="Roteiro de viagem por Barcelona, Montserrat e Andorra em fevereiro de 2027, com o dia a dia em horários, a lista de ingressos de Espanha, Andorra e Portugal com preço e situação de venda, e uma lista de compras para marcar. Lembra um livreto de viagem ilustrado, em azul mediterrâneo e dourado, com desenhos de cada dia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a friends' trip booklet, warm and clear, same family as the Uruguay guide
+   IDEA a travel booklet with a ticket wallet: route line, hanging-date days, then the tickets and what to buy when
+   PICTURE dusk over Barcelona: Montserrat's jagged rock, Sagrada Família spires, snowy Pyrenees with a skier; one drawing per day
+   COLOUR Mediterranean blue #1f5fa8 fields, white ground, ink #13202e, Catalan gold #f2b705 accent; status colours only on ticket tags
+   TYPE Barlow Condensed 800 + Barlow
+   LAYOUT title band with key figures, full-width scene, stop line, days, buy-now list, ticket tables, Fátima, budget, checklist; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1524);--ink:light-dark(#13202e,#e9f0f8);--soft:light-dark(#4b5b6c,#a9b9cb);--sea:light-dark(#1f5fa8,#14365f);--seat:light-dark(#e8f0fa,#0f2238);--gold:#f2b705;--line:light-dark(#d6e1ee,#243b57);--card:light-dark(#f5f8fc,#0e1f33);--ok:light-dark(#d9f2e3,#123d27);--okt:light-dark(#11633a,#8fe0b2);--wt:light-dark(#fdefc4,#4a3a07);--wtt:light-dark(#6b4c00,#ffd866);--off:light-dark(#fbe0de,#4a1714);--offt:light-dark(#9b2219,#ffb0a8)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,56px)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:18px}
+h3{font-size:24px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sea);color:#fff;padding-bottom:20px}
+.top p{margin:8px 0 0;font-size:17px;max-width:62ch;opacity:.95}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:22px}
+.fg{border-top:3px solid var(--gold);padding-top:8px}
+.fg b{display:block;font:800 clamp(28px,4vw,38px)/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.fg span{font-size:14px;opacity:.9}
+.hero{display:block;width:100%;height:clamp(220px,34vw,420px);background:var(--sea)}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;text-decoration:none;font-weight:600;padding:10px 14px;border-radius:22px;background:var(--seat)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.lede{margin:-6px 0 20px;max-width:70ch}
+.stops{display:flex;flex-wrap:wrap;margin:6px 0 0;padding:0;list-style:none}
+.stops li{flex:1 1 110px;position:relative;padding:28px 6px 4px;font-size:15px}
+.stops li::before{content:"";position:absolute;top:10px;left:0;right:0;height:6px;background:var(--sea)}
+.stops li.snow::before{background:#8ec5ec}
+.stops li::after{content:"";position:absolute;top:4px;left:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--ink)}
+.stops li.star::after{background:var(--gold)}
+.stops b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:19px;line-height:1.1}
+.stops small{color:var(--soft);font-size:13px}
+.days{list-style:none;margin:0;padding:0}
+.day{display:grid;grid-template-columns:7.5em minmax(0,1fr) 150px;gap:20px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.dt{font-family:"Barlow Condensed",sans-serif;line-height:1}
+.dt b{display:block;font-size:44px;font-weight:800}
+.dt span{font-size:17px;color:var(--soft);font-weight:600}
+.day h3{margin-bottom:4px}
+.meta{display:inline-block;font-weight:600;font-size:14px;background:var(--seat);border-radius:6px;padding:2px 8px;margin-bottom:8px}
+.sl{list-style:none;margin:6px 0 0;padding:0}
+.sl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;padding:3px 0}
+.sl li>b{font:800 18px/1.35 "Barlow Condensed",sans-serif;white-space:nowrap;color:var(--sea)}
+:root[data-theme=dark] .sl li>b{color:#8ec5ec}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sl li>b{color:#8ec5ec}}
+.tip{margin-top:8px;padding:8px 12px;border-left:4px solid var(--gold);background:var(--card);font-size:15px}
+.ill{width:150px;height:112px;border-radius:10px;overflow:hidden;display:block}
+.alt{background:var(--seat)}
+.buy{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.bk{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.bk h3{font-size:22px}
+.bk ol{margin:8px 0 0;padding-left:1.2em}
+.bk li{margin:4px 0}
+.bk.now{border:2px solid var(--gold)}
+.st{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;white-space:nowrap}
+.s-ok{background:var(--ok);color:var(--okt)}
+.s-w{background:var(--wt);color:var(--wtt)}
+.s-off{background:var(--off);color:var(--offt)}
+.s-loc{background:var(--seat);color:var(--ink);border:1px solid var(--line)}
+.s-no{background:var(--card);color:var(--soft);border:1px solid var(--line)}
+.tk{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:8px}
+.tk th{text-align:left;color:var(--soft);font-weight:600;font-size:14px;padding:6px;border-bottom:1px solid var(--line)}
+.tk td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.tk td.p{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tk small{color:var(--soft)}
+.sub{font-size:26px;margin:30px 0 12px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 14px;font-size:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,44px)}
+.plan{background:var(--gold);color:#1a1200;border-radius:12px;padding:14px 18px}
+.plan>b{font:800 22px/1.1 "Barlow Condensed",sans-serif}
+.plan ul{margin:8px 0 0;padding-left:1.2em}
+.plan li{margin:4px 0}
+.plan p{margin:8px 0 0;font-size:15px}
+.fat{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+.flow{list-style:none;margin:0;padding:0 0 0 16px;border-left:3px solid var(--sea)}
+.flow li{position:relative;padding:5px 0}
+.flow li::before{content:"";position:absolute;left:-24px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--sea)}
+.flow li.hl::before{background:var(--gold);border-color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card svg{width:100%;height:130px;border-radius:8px;display:block;margin-bottom:10px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:8px 0 0;font-size:15px}
+.kv dt{color:var(--soft)}
+.kv dd{margin:0;font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.bud{width:100%;border-collapse:collapse}
+.bud td,.bud th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}
+.bud th{font-size:14px;color:var(--soft);font-weight:600}
+.bud td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bud tr.tot td{font-weight:700;font-size:18px;border-bottom:0}
+.big{font:800 clamp(44px,7vw,64px)/1 "Barlow Condensed",sans-serif;color:var(--sea)}
+:root[data-theme=dark] .big{color:#8ec5ec}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:#8ec5ec}}
+.free{columns:2 220px;padding-left:1.1em;margin:0}
+.free li{margin:0 0 4px;break-inside:avoid}
+.chk{list-style:none;padding:0;margin:0 0 18px}
+.chk li{border-bottom:1px solid var(--line)}
+.chk label{display:flex;gap:12px;align-items:center;min-height:44px;padding:6px 0;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--sea);flex:none}
+.chk input:checked+span{text-decoration:line-through;color:var(--soft)}
+.chk h3{font-size:20px;margin-top:6px}
+button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ct div{background:var(--card);border-radius:10px;padding:12px 14px}
+.ct b{display:block}
+.note{font-size:15px;color:var(--soft);max-width:75ch}
+footer{font-size:13px;color:var(--soft)}
+.scroll{overflow-x:auto}
+@media(max-width:760px){.day{grid-template-columns:5.5em minmax(0,1fr)}.ill{grid-column:2;width:100%;max-width:320px;height:120px}.cols,.two,.fat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.dt b{font-size:34px}.stops li{flex-basis:46%}.tk{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.skier{animation:glide 4s ease-out both}@keyframes glide{from{transform:translate(-40px,-30px);opacity:0}to{transform:none;opacity:1}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f74c0"/><stop offset="1" stop-color="#a9d4f2"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3a95a"/><stop offset="1" stop-color="#fde3ae"/></linearGradient>
+<linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc8ea"/><stop offset="1" stop-color="#eef6fc"/></linearGradient>
+<symbol id="i-aviao" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 92h160v28H0z" fill="#3a4450"/><path d="M0 104h20m14 0h20m14 0h20m14 0h20m14 0h20" stroke="#f2b705" stroke-width="3"/><path d="M30 46l80-10 18 4-18 6-80 4z" fill="#fff"/><path d="M70 42l-14-18h10l24 16zM70 48l-10 16h10l20-16z" fill="#dfe8f2"/><path d="M34 44l-8-12h8l8 10z" fill="#c8312b"/><path d="M48 84l10-14h34l12 14h12v12H40V84z" fill="#1f5fa8"/><path d="M62 72h12v11H55zM78 72h12l9 11H78z" fill="#cfe9fb"/><circle cx="58" cy="96" r="7" fill="#13202e"/><circle cx="102" cy="96" r="7" fill="#13202e"/></symbol>
+<symbol id="i-gaudi" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><g fill="#c9a47a"><path d="M40 104l6-62q3-10 6 0l6 62z"/><path d="M58 104l7-78q3-10 6 0l7 78z"/><path d="M82 104l7-78q3-10 6 0l7 78z"/><path d="M104 104l6-62q3-10 6 0l6 62z"/></g><g fill="#f2b705"><circle cx="49" cy="38" r="3"/><circle cx="68" cy="22" r="3"/><circle cx="92" cy="22" r="3"/><circle cx="113" cy="38" r="3"/></g><path d="M30 104h100v16H30z" fill="#a8855c"/><path d="M0 108h160v12H0z" fill="#6f7a86"/><g fill="#1f5fa8"><circle cx="12" cy="98" r="6"/><circle cx="148" cy="98" r="6"/></g><g fill="#c8312b"><circle cx="20" cy="104" r="4"/><circle cx="140" cy="104" r="4"/></g></symbol>
+<symbol id="i-montserrat" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 120V70l10-22 8 14 8-30 10 26 8-36 10 28 8-22 10 30 8-34 10 30 8-18 10 26 8-28 10 30 8-12 6 18v48z" fill="#c98f7a"/><path d="M0 120V88l20-10 30 6 30-8 30 6 30-8 20 4v42z" fill="#7a9a58"/><path d="M62 88h36v14H62z" fill="#efe6d6"/><path d="M60 84h40v6H60z" fill="#d4c3a6"/><path d="M76 72h8v14h-8z" fill="#d4c3a6"/><path d="M110 60l40-30" stroke="#13202e" stroke-width="2"/><rect x="126" y="40" width="10" height="8" rx="2" fill="#c8312b"/></symbol>
+<symbol id="i-neve" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gw)"/><path d="M0 74l34-40 26 26 30-46 34 40 36-24v90H0z" fill="#fff"/><path d="M34 34l-12 14h8l4-4 6 6zM90 14l-10 16 8-2 4 6 6-8z" fill="#c4d7e8"/><path d="M0 120V84q80-30 160 6v30z" fill="#f4f9fd"/><g class="sk"><path d="M60 98l40-12" stroke="#13202e" stroke-width="3" stroke-linecap="round"/><path d="M78 92l-4-16 8-6 8 4-2 12z" fill="#c8312b"/><circle cx="82" cy="64" r="5" fill="#f2b705"/><path d="M70 82l-10 8M92 78l14-4" stroke="#13202e" stroke-width="2"/></g><path d="M120 40v60M116 48h8M116 62h8" stroke="#6f7a86" stroke-width="2"/></symbol>
+<symbol id="i-gotico" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 104h160v16H0z" fill="#7d7468"/><path d="M48 104V54h64v50z" fill="#b59e84"/><path d="M58 54V26l6-14 6 14v28zM90 54V26l6-14 6 14v28z" fill="#a38c72"/><path d="M70 104V78q10-16 20 0v26z" fill="#5b4a3a"/><circle cx="80" cy="64" r="7" fill="#f2b705" opacity=".8"/><path d="M0 40l60 20" stroke="#13202e" stroke-width="1.5"/><rect x="20" y="42" width="10" height="9" rx="2" fill="#c8312b"/><path d="M118 104V70h30v34z" fill="#c4b39b"/><path d="M14 104V80h26v24z" fill="#c4b39b"/></symbol>
+<symbol id="i-tibidabo" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 120V70q50-50 100-14t60 4v60z" fill="#5e8a4c"/><path d="M58 50V30h16v20z" fill="#efe6d6"/><path d="M62 30V18h8v12z" fill="#d4c3a6"/><path d="M66 18V8" stroke="#f2b705" stroke-width="3"/><circle cx="96" cy="50" r="10" fill="none" stroke="#c8312b" stroke-width="3"/><path d="M96 40v20M86 50h20" stroke="#c8312b" stroke-width="1.5"/><path d="M0 120V96h160v24z" fill="#1f5fa8"/><path d="M18 106h124" stroke="#f2b705" stroke-width="3"/><path d="M110 96q20-14 40 0" fill="#1a4c88"/></symbol>
+<symbol id="i-trem" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gs)"/><path d="M0 72q50-16 90-6t70-4v58H0z" fill="#d8b27c"/><path d="M0 98h160v6H0z" fill="#6f7a86"/><path d="M0 104h160" stroke="#3a4450" stroke-width="3" stroke-dasharray="6 8"/><path d="M14 94V70q0-8 10-8h100q24 0 30 20v12z" fill="#fff"/><path d="M20 70h86v10H20z" fill="#13202e"/><path d="M130 72q14 2 20 12h-20z" fill="#13202e"/><path d="M14 86h140" stroke="#c8312b" stroke-width="4"/><circle cx="126" cy="26" r="11" fill="#f2b705"/></symbol>
+<symbol id="i-fatima" viewBox="0 0 160 120"><rect width="160" height="120" fill="url(#gd)"/><path d="M0 100h160v20H0z" fill="#e8e1d2"/><path d="M50 100V56h60v44z" fill="#fbf8f1"/><path d="M74 56V22h12v34z" fill="#f3eee3"/><path d="M80 22V8M74 14h12" stroke="#13202e" stroke-width="2.5"/><path d="M58 100V76q6-10 12 0v24zM90 100V76q6-10 12 0v24z" fill="#cbbfa6"/><path d="M10 100V62h40v38zM110 100V62h40v38z" fill="#efe9dc"/><path d="M10 62h40M110 62h40" stroke="#cbbfa6" stroke-width="3"/><circle cx="80" cy="34" r="5" fill="#1f5fa8"/></symbol>
+</defs>
+</svg>
+
+<header class="band top">
+<div class="wrap">
+<h1>Viagem Europa: Barcelona, Andorra e Portugal</h1>
+<p>Base em Sant Cugat, com os amigos e de carro: Gaudí, Montserrat, um dia de neve em Grandvalira e Barcelona a pé, de 15 a 21 de fevereiro de 2027. Depois, trem para Madrid. Abaixo também está tudo o que precisa de ingresso, em Portugal e na Espanha.</p>
+<div class="figs">
+<div class="fg"><b>7 dias</b><span>em Barcelona e região</span></div>
+<div class="fg"><b>1 noite</b><span>em Andorra, para esquiar</span></div>
+<div class="fg"><b>3 ingressos</b><span>para comprar já</span></div>
+<div class="fg"><b>≈ €191</b><span>de ingressos com preço fixo, por pessoa</span></div>
+</div>
+</div>
+</header>
+
+<svg class="hero" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração: entardecer sobre Barcelona, com as pedras serrilhadas de Montserrat, as torres da Sagrada Família, os Pirineus nevados com um esquiador e o carro do grupo na estrada à beira-mar">
+<defs>
+<linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5fa8"/><stop offset=".6" stop-color="#f4c27a"/><stop offset="1" stop-color="#f0995a"/></linearGradient>
+<linearGradient id="hm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d89a84"/><stop offset="1" stop-color="#a86b5a"/></linearGradient>
+<linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6cb5"/><stop offset="1" stop-color="#143f74"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#hs)"/>
+<circle cx="600" cy="250" r="54" fill="#f2b705" opacity=".9"/>
+<path d="M760 290l70-120 40 50 70-130 60 80 50-50 70 100 80-60v130z" fill="#fff"/>
+<path d="M830 170l-24 40h18l10-12zM940 90l-22 38 16-4 8 12 12-16zM1050 120l-16 30 14-2z" fill="#c4d7e8"/>
+<path d="M760 290q220-40 440-10v20H760z" fill="#e9f3fb"/>
+<g class="skier"><path d="M960 214l50-16" stroke="#13202e" stroke-width="4" stroke-linecap="round"/><path d="M982 206l-4-20 10-8 10 6-3 14z" fill="#c8312b"/><circle cx="988" cy="170" r="7" fill="#f2b705"/><path d="M968 196l-14 10M1000 190l18-6" stroke="#13202e" stroke-width="3"/></g>
+<path d="M0 300V200l20-50 14 30 16-70 18 54 16-80 18 64 14-48 18 62 16-74 18 66 14-40 18 56 16-60 18 70 14-30 14 40 18-20v100z" fill="url(#hm)"/>
+<g fill="#c9a47a"><path d="M470 300l14-150q6-20 12 0l14 150z"/><path d="M510 300l16-196q6-22 12 0l16 196z"/><path d="M560 300l16-196q6-22 12 0l16 196z"/><path d="M610 300l14-150q6-20 12 0l14 150z"/><path d="M536 300l10-230q8-26 16 0l10 230z"/></g>
+<g fill="#f2b705"><circle cx="490" cy="142" r="6"/><circle cx="532" cy="96" r="6"/><circle cx="554" cy="62" r="7"/><circle cx="582" cy="96" r="6"/><circle cx="630" cy="142" r="6"/></g>
+<path d="M440 300h240v20H440z" fill="#a8855c"/>
+<path d="M0 296q150-12 300 0t300 0 300 0 300 0v124H0z" fill="url(#hw)"/>
+<path d="M0 322q120-10 240 0t240 0 240 0 240 0 240 0" stroke="#a9d4f2" stroke-width="3" fill="none" opacity=".5"/>
+<path d="M0 362q300-26 600-10t600 4v64H0z" fill="#3a4450"/>
+<path d="M0 392q300-22 600-10t600 4" stroke="#f2b705" stroke-width="5" stroke-dasharray="40 30" fill="none"/>
+<g transform="translate(240 332)"><path d="M0 26l14-26h70l22 26h16v20H-10V26z" fill="#fff"/><path d="M20 4h26v20H10zM52 4h28l18 20H52z" fill="#cfe9fb"/><circle cx="14" cy="46" r="11" fill="#13202e"/><circle cx="96" cy="46" r="11" fill="#13202e"/><rect x="10" y="-14" width="80" height="12" rx="3" fill="#1f5fa8"/></g>
+</svg>
+
+<nav class="scroll" aria-label="Seções">
+<a href="#rota">Rota</a><a href="#dias">Dia a dia</a><a href="#comprar">O que comprar</a><a href="#espanha">Ingressos Espanha e Andorra</a><a href="#portugal">Ingressos Portugal</a><a href="#fatima">Fátima</a><a href="#custos">Custos</a><a href="#checklist">Checklist</a><a href="#contatos">Contatos</a>
+</nav>
+
+<section class="band" id="rota">
+<div class="wrap">
+<h2>A rota em paradas</h2>
+<ol class="stops" id="stops"></ol>
+<p class="note" style="margin-top:14px">Vocês ficam em duas casas em Sant Cugat, a uns 5 km uma da outra, por isso o carro faz sentido. Amarelo marca os pontos altos da semana. Azul-claro é o trecho de neve.</p>
+</div>
+</section>
+
+<section class="band alt" id="dias">
+<div class="wrap">
+<h2>Dia a dia</h2>
+<ol class="days" id="days"></ol>
+</div>
+</section>
+
+<section class="band" id="comprar">
+<div class="wrap">
+<h2>O que comprar, e quando</h2>
+<p class="lede">Situação das bilheterias oficiais conferida em 06/12/2026. Os ingressos de Gaudí abrem aos poucos, por isso a ordem importa.</p>
+<div class="buy">
+<div class="bk now"><h3>Comprar agora</h3><ol><li><b>Park Güell</b>, 16/02, 13h30 ou 14h</li><li><b>Casa Batlló</b>, 16/02, 16h45 ou 17h</li><li><b>Grandvalira</b>, 18/02: forfait, aluguel e aula, se precisarem</li><li>Hotel em <b>El Tarter</b> ou Canillo para 17/02</li></ol></div>
+<div class="bk"><h3>Comprar assim que abrir</h3><ol><li><b>Sagrada Família</b>, 16/02 às 9h. Abre uns 2 meses antes, provavelmente na segunda quinzena de dezembro</li><li><b>Torre de Belém</b>, que tem pouca vaga</li><li><b>Mosteiro dos Jerónimos</b></li><li><b>Montserrat</b>, só o ingresso de €12</li></ol></div>
+<div class="bk"><h3>Comprar depois</h3><ol><li><b>Oceanário + Telecabine</b>, quando o dia estiver definido</li><li>Trem Barcelona–Madrid de 21/02, perto das 14h</li><li><b>Camp Nou</b> e <b>Tibidabo</b>, só depois de confirmada a data do jogo</li></ol></div>
+<div class="bk"><h3>Não comprar antes</h3><ol><li><b>La Pedrera</b>: o plano é ver só a fachada</li><li><b>Lisboa Card</b>: Santa Justa e o Azulejo estão fechados, e Jerónimos e Torre exigem reserva à parte</li><li>Capela dos Ossos, museus de Fátima, Monsaraz e Castelo de Montjuïc: compra-se no local</li></ol></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="espanha">
+<div class="wrap">
+<h2>Ingressos: Barcelona, Montserrat e Andorra</h2>
+<div class="legend"><span><span class="st s-ok">À venda</span> já dá para comprar</span><span><span class="st s-w">Aguardar</span> fevereiro ainda não abriu ou depende de outra decisão</span><span><span class="st s-loc">No local</span> compra na hora</span><span><span class="st s-no">Não comprar</span></span></div>
+<div class="scroll"><table class="tk stack"><thead><tr><th>Atração</th><th>Preço por pessoa</th><th>Situação</th><th>O que fazer</th></tr></thead><tbody id="tes"></tbody></table></div>
+<div class="two" style="margin-top:26px">
+<div class="plan"><b>E o Barcelona x Levante?</b>
+<p>A página de ingressos ainda diz sábado 20 ou domingo 21, sem horário. O calendário geral já mostra domingo, 21/02, mas de forma provisória. Por isso o roteiro não conta com o jogo.</p>
+<ul>
+<li><b>Jogo no sábado à noite:</b> Tibidabo de manhã e o jogo no lugar do tour do Camp Nou.</li>
+<li><b>Jogo no sábado às 14h ou 16h15:</b> só o jogo, e o Tibidabo vai para sexta bem cedo.</li>
+<li><b>Jogo no domingo:</b> vocês não vão, como já decidiram, e compram o tour para sábado.</li>
+</ul>
+<p>No dia do jogo, deixem o carro em Sant Cugat, vão de trem e metrô e cheguem 1h30 antes.</p></div>
+<div>
+<h3 class="sub" style="margin-top:0">Barcelona que não exige ingresso</h3>
+<ul class="free"><li>Las Ramblas</li><li>La Boqueria</li><li>Bairro Gótico</li><li>El Born</li><li>Parc de la Ciutadella</li><li>Arc de Triomf</li><li>Barceloneta e Port Vell</li><li>Fachadas da Casa Batlló e de La Pedrera</li><li>Templo e mirante do Tibidabo</li><li>Parte externa do Hospital de Sant Pau</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="portugal">
+<div class="wrap">
+<h2>Ingressos: Portugal</h2>
+<p class="lede">Os dias em Portugal não estavam detalhados nesta conversa, então aqui fica só o que se paga em cada lugar.</p>
+<div class="scroll"><table class="tk stack"><thead><tr><th>Atração</th><th>Preço por pessoa</th><th>Situação</th><th>O que fazer</th></tr></thead><tbody id="tpt"></tbody></table></div>
+<h3 class="sub">Portugal que não exige ingresso</h3>
+<ul class="free"><li>Centro Vasco da Gama</li><li>Bairros históricos e mirantes de Lisboa</li><li>Igreja dos Jerónimos (o claustro é pago)</li><li>Santuário e missa de Fátima</li><li>Casas dos pastorinhos, Valinhos e Loca do Anjo</li><li>Templo Romano de Évora</li><li>Igreja de São Francisco, em Évora</li><li>Vila, muralhas e castelo de Monsaraz</li><li>Praias, falésias e mirantes do Algarve, como Ponta da Piedade e Algar Seco</li></ul>
+<p class="note">O elétrico 28 e os demais transportes de Lisboa são pagos, mas não têm reserva: use o bilhete avulso ou o cartão de 24 horas.</p>
+</div>
+</section>
+
+<section class="band alt" id="fatima">
+<div class="wrap fat">
+<div>
+<h2>Fátima, com o Museu de Cera</h2>
+<p class="lede" style="margin:0 0 16px">O Museu de Cera que você visitou em 2001 continua funcionando, perto do Santuário. Ele não é o Museu do Santuário: são duas atrações diferentes. Se o horário apertar, fiquem com o de cera.</p>
+<ol class="flow">
+<li>Santuário e Capelinha das Aparições</li>
+<li>Basílicas e túmulos dos pastorinhos</li>
+<li>Missa</li>
+<li class="hl"><b>Museu de Cera de Fátima</b>, de 35 a 45 minutos</li>
+<li>Almoço</li>
+<li>Aljustrel: casas de Lúcia, Francisco e Jacinta</li>
+<li>Poço do Arneiro</li>
+<li>Valinhos</li>
+<li>Loca do Anjo e trecho da Via-Sacra</li>
+</ol>
+</div>
+<div class="card">
+<svg viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#i-fatima"/></svg>
+<h3>Museu de Cera (MUCEFA)</h3>
+<p style="margin:6px 0 0;font-size:15px">32 cenas e cerca de 120 figuras: as aparições, os pastorinhos, as visitas de João Paulo II e a beatificação de 2000.</p>
+<dl class="kv">
+<dt>Adulto</dt><dd>€10,60</dd>
+<dt>Acima de 65</dt><dd>€9,15</dd>
+<dt>6 a 17 anos</dt><dd>€6,95</dd>
+<dt>Seg a sex</dt><dd>9h30–13h e 14h–18h</dd>
+<dt>Sáb e dom</dt><dd>9h30–18h</dd>
+<dt>Onde</dt><dd>Rua Jacinta Marto, a poucos minutos do Santuário</dd>
+<dt>Venda</dt><dd>Site oficial ou bilheteria</dd>
+</dl>
+<p class="note" style="margin:10px 0 0">O Museu do Santuário custa €3, comprado no local. A exposição temporária "Refúgio e Caminho" é gratuita.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="custos">
+<div class="wrap cols">
+<div>
+<h2>Ingressos por pessoa</h2>
+<table class="bud"><thead><tr><th>Ingresso</th><th style="text-align:right">Preço</th></tr></thead><tbody id="bud"></tbody></table>
+</div>
+<div>
+<p style="margin:0;color:var(--soft);font-weight:600">Total dos preços fixos</p>
+<div class="big" id="btot"></div>
+<p>Somam só os ingressos que estão no plano e que têm preço fixo. Para um casal, é o dobro.</p>
+<p><b>Fora da conta, porque o preço varia:</b> Casa Batlló, forfait de Grandvalira, funicular de Sant Joan e Camp Nou (a partir de €38). <b>Também fora:</b> aluguel de esqui (a partir de €26) e aula (a partir de €60 a coletiva, €130,50 a particular de 2h).</p>
+<p style="font-size:14px;color:var(--soft)">Preços conferidos em 06/12/2026 nos sites oficiais. Podem mudar até fevereiro.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="checklist">
+<div class="wrap cols">
+<div>
+<h2>Checklist de compras e reservas</h2>
+<div id="chk"></div>
+<p><button type="button" id="reset">Desmarcar tudo</button></p>
+<p style="font-size:14px;color:var(--soft)">As marcações ficam salvas só neste aparelho.</p>
+</div>
+<div>
+<h2>Carro e neve</h2>
+<ul style="padding-left:1.1em;margin:0">
+<li><b>Modelo:</b> para quatro adultos com malas, VW Caddy ou Peugeot 5008. O Cupra Terramar serve, mas fica apertado com quatro malas grandes.</li>
+<li><b>Retirada e devolução:</b> retirar no aeroporto e devolver em Barcelona Sants. Mesmo com taxa, economiza tempo no dia 21.</li>
+<li><b>Andorra exige pneus de inverno ou correntes</b> de 11 de novembro a 15 de maio, em todas as estradas.</li>
+<li><b>Peça por escrito à locadora:</b> autorização para entrar em Andorra, seguro válido fora da Espanha, correntes do tamanho do pneu e confirmação dos pneus de inverno. "Adequado para neve" não basta.</li>
+<li><b>Na cidade:</b> deixem o carro num só estacionamento o dia todo e circulem de metrô ou táxi.</li>
+<li><b>No dia do esqui:</b> parem às 16h–16h30 e deixem o motorista descansar parte do dia, porque a volta é longa.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band" id="contatos">
+<div class="wrap">
+<h2>Contatos úteis</h2>
+<div class="ct">
+<div><b>Emergência na Espanha, em Portugal e em Andorra</b>112</div>
+<div><b>Bilheterias oficiais</b><a href="https://sagradafamilia.org">sagradafamilia.org</a> · <a href="https://parkguell.barcelona">parkguell.barcelona</a> · <a href="https://www.casabatllo.es">casabatllo.es</a></div>
+<div><b>Neve e Montserrat</b><a href="https://www.grandvalira.com">grandvalira.com</a> · <a href="https://www.montserratvisita.com">montserratvisita.com</a></div>
+<div><b>Portugal</b><a href="https://www.oceanario.pt">oceanario.pt</a> · <a href="https://castelodesaojorge.pt">castelodesaojorge.pt</a> · <a href="https://www.museusemonumentos.pt">museusemonumentos.pt</a></div>
+<div><b>Elevador de Santa Justa</b>Acompanhem a reabertura em <a href="https://www.carris.pt">carris.pt</a></div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p>Organizado a partir da conversa "Viagem Europa", com horários, preços e situação de venda conferidos nas bilheterias oficiais em 06/12/2026. A conversa traz o roteiro de Barcelona e a lista de ingressos. O dia a dia em Portugal e em Madrid não estava nela. Confirmem cada compra perto da data.</p>
+</div>
+</footer>
+
+<script>
+{
+const stops=[
+ ["Aeroporto de Barcelona","chegada 15/02",""],
+ ["Sant Cugat","base do grupo",""],
+ ["Sagrada Família","16/02 às 9h","star"],
+ ["Montserrat","17/02 de manhã","star"],
+ ["El Tarter, Andorra","noite de 17/02","snow"],
+ ["Grandvalira","esqui em 18/02","snow star"],
+ ["Barcelona a pé","19 e 20/02",""],
+ ["Barcelona Sants","devolução do carro",""],
+ ["Madrid","trem em 21/02","star"]
+];
+document.getElementById('stops').innerHTML=stops.map(s=>`<li class="${s[2]}"><b>${s[0]}</b><small>${s[1]}</small></li>`).join('');
+
+const days=[
+ {d:"15",w:"seg · fev",t:"Chegada e Sant Cugat",m:"dia leve",i:"aviao",s:[["","Retirada do carro no aeroporto."],["","Encontro com os amigos e ida para Sant Cugat."],["","Só jantar e descanso."]],tip:"Na locadora, confirmem a devolução em Barcelona Sants e a autorização para Andorra."},
+ {d:"16",w:"ter · fev",t:"O grande dia de Gaudí",m:"carro num estacionamento o dia todo",i:"gaudi",s:[["9h","<b>Sagrada Família</b>, primeiro horário. Reservem de 1h30 a 2h. A torre é opcional, caso alguém não goste de escada ou altura."],["11h15","<b>Hospital de Sant Pau</b>, a 10 minutos a pé: parte externa e a avenida Gaudí. O interior fica opcional."],["13h30","Almoço rápido em Gràcia e <b>Park Güell</b>, por cerca de 2 horas."],["16h45","<b>Casa Batlló</b> por dentro, cerca de 1h15. Depois, Passeig de Gràcia, fachada de <b>La Pedrera</b> e jantar no Eixample."]],tip:"Casa Batlló por dentro e La Pedrera só por fora. As duas por dentro no mesmo dia ficam repetitivas e caras."},
+ {d:"17",w:"qua · fev",t:"Montserrat e subida para Andorra",m:"≈ 1 h + 2h30 a 3 h de estrada",i:"montserrat",s:[["7h","Saída de Sant Cugat."],["8h","<b>Montserrat</b>: basílica, a <b>Moreneta</b>, praça e mirantes, funicular de Sant Joan e uma caminhada curta com vista."],["12h30","Almoço antes de pegar a estrada."],["13h","Saída para Andorra."],["16h30","Chegada a <b>El Tarter</b>, ou Canillo se todos forem iniciantes. Check-in, retirada e ajuste dos equipamentos, conferência do forfait e jantar cedo."]],tip:"O funicular de Sant Joan volta a funcionar em 12/02. O da Santa Cova fica fechado até 19/03, e não dá tempo de ir a pé. Com tempo ruim e sem vista, troquem Sant Joan pelo Museu de Montserrat."},
+ {d:"18",w:"qui · fev",t:"Esqui em Grandvalira",m:"volta: saída 17h, chegada 20h30–21h30",i:"neve",s:[["7h30","Café da manhã."],["8h15","Chegada à base."],["9h","Início do esqui. Quem nunca esquiou faz aula de manhã."],["12h30","Almoço."],["16h","Encerramento entre 16h e 16h30."],["17h","Volta para Sant Cugat."]],tip:"Pistas abertas normalmente das 9h às 17h, na temporada de 4/12 a 4/04. Sem aula, o primeiro dia costuma ir embora tentando aprender a parar."},
+ {d:"19",w:"sex · fev",t:"Montjuïc e Barcelona histórica",m:"carro perto da Plaça d'Espanya",i:"gotico",s:[["9h","<b>Montjuïc</b>, cerca de 3 horas: teleférico, castelo, mirantes do porto, área olímpica, vista do MNAC e escadarias da Plaça d'Espanya."],["12h30","Plaça Catalunya, <b>La Rambla</b> e almoço perto da <b>Boqueria</b>, longe dos balcões virados para a Rambla."],["14h30","<b>Bairro Gótico</b>: Catedral, Carrer del Bisbe, Plaça Sant Jaume, bairro judeu e Plaça Reial."],["16h30","<b>El Born e Ciutadella</b>: Santa Maria del Mar, ruas do Born, parque, Cascata Monumental e Arc de Triomf."]],tip:"Jantar no Born ou na Barceloneta. Em fevereiro, a Barceloneta é o primeiro corte se o dia atrasar."},
+ {d:"20",w:"sáb · fev",t:"Tibidabo e Camp Nou",m:"plano sem jogo",i:"tibidabo",s:[["9h30","Saída para o Tibidabo."],["10h","Templo, mirantes e Área Panorâmica, que em fevereiro abre nos fins de semana."],["13h","Almoço."],["14h30","<b>Camp Nou</b>, até umas 16h30."],["17h","Port Vell, Barceloneta ou compras, e jantar de despedida."]],tip:"Se o jogo cair no sábado, o dia muda. Vejam o quadro <a href=\"#espanha\">Barcelona x Levante</a>."},
+ {d:"21",w:"dom · fev",t:"Trem para Madrid",m:"trem perto das 14h",i:"trem",s:[["8h30","Café da manhã."],["10h","Fechar as malas."],["10h30","Saída das casas."],["11h30","Devolução do carro em <b>Barcelona Sants</b>."],["12h","Almoço rápido na estação."],["14h","Trem para Madrid."]]}
+];
+document.getElementById('days').innerHTML=days.map(x=>`<li class="day"><div class="dt"><b>${x.d}</b><span>${x.w}</span></div><div><h3>${x.t}</h3><span class="meta">${x.m}</span><ul class="sl">${x.s.map(s=>`<li><b>${s[0]||'·'}</b><span>${s[1]}</span></li>`).join('')}</ul>${x.tip?`<div class="tip">${x.tip}</div>`:''}</div><svg class="ill" viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#i-${x.i}"/></svg></li>`).join('');
+
+const S={ok:["s-ok","À venda"],hold:["s-ok","À venda, mas esperar"],w:["s-w","Aguardar"],loc:["s-loc","No local"],no:["s-no","Não comprar"],off:["s-off","Fechado"]};
+const row=r=>`<tr><td><b>${r[0]}</b>${r[1]?`<br><small>${r[1]}</small>`:''}</td><td class="p">${r[2]}</td><td><span class="st ${S[r[3]][0]}">${S[r[3]][1]}</span></td><td>${r[4]}</td></tr>`;
+const es=[
+ ["Sagrada Família","16/02, 9h","€26 · com torre €36","w","Calendário de fevereiro ainda bloqueado. Comprar o simples, sem torre, assim que abrir."],
+ ["Park Güell","16/02, 13h30–14h","€18","ok","Dia 16/02/2027 já liberado. Comprar agora."],
+ ["Casa Batlló","16/02, 16h45–17h","varia por horário","ok","Fevereiro todo aberto. Silver se quiserem o terraço, Blue é o mais barato."],
+ ["Grandvalira: forfait","18/02","varia","ok","Obrigatório mesmo com aula. Comprar antes sai até 15% mais barato."],
+ ["Grandvalira: aluguel","equipamento completo","desde €26","ok","Pode retirar na tarde de 17/02."],
+ ["Grandvalira: aula","coletiva de 3h ou particular de 2h","€60 · €130,50","ok","Para quatro iniciantes, a particular dividida compensa. O valor é para uma pessoa, com pequeno acréscimo por pessoa extra."],
+ ["Montserrat","Ticket to the Throne of Our Lady","€12","w","Fevereiro ainda não abriu. Inclui a Moreneta, a basílica e o audioguia. Os pacotes de €20 a €25 não valem pelo tempo."],
+ ["Funicular de Sant Joan","Montserrat","à parte","loc","Comprar no local."],
+ ["La Pedrera","","desde €29","no","Fevereiro ainda não abriu e o plano é só a fachada."],
+ ["Teleférico de Montjuïc","ida e volta, online","€17,10","ok","Vale por 90 dias e não marca horário. Pode comprar, sem pressa."],
+ ["Castelo de Montjuïc","","€12","loc","Em fevereiro não precisa comprar antes."],
+ ["Tibidabo","templo e mirante grátis","completo €39","w","Esperar janeiro e a data do jogo para saber o que abre no sábado."],
+ ["Camp Nou Experience","Museum Flexible ou estádio","desde €38 · €69","hold","O Flexible vale até 28/02/2027. Esperar a data do jogo."],
+ ["Barcelona x Levante","20 ou 21/02","varia","w","Ingresso comum ainda indefinido. Só o VIP aparece à venda."]
+];
+const pt=[
+ ["Oceanário + Telecabine","Lisboa, Parque das Nações","€33,90","ok","Melhor que o avulso (€25,50 + €9,50). Comprar quando o dia estiver fechado. A Telecabine funciona das 11h às 18h."],
+ ["Castelo de São Jorge","Lisboa","€17","ok","Venda só pela BOL, a plataforma oficial. Sem urgência."],
+ ["Torre de Belém","Lisboa","€15","w","Horários marcados e pouca vaga: comprar no dia em que fevereiro abrir."],
+ ["Mosteiro dos Jerónimos","claustro e áreas do mosteiro","€18","w","A igreja é gratuita. Comprar assim que fevereiro abrir."],
+ ["Museu de Cera de Fátima","MUCEFA","€10,60","ok","Online ou na bilheteria."],
+ ["Museu do Santuário de Fátima","","€3","loc","Opcional, se sobrar tempo."],
+ ["Capela dos Ossos + Presépios","Igreja de São Francisco, Évora","€7","loc","Bilhete único no balcão."],
+ ["Museu do Fresco + Casa da Inquisição","Monsaraz","€1","loc","Bilhete único."],
+ ["Fortaleza de Sagres","Algarve","€10","loc","Só se ficarem no Algarve."],
+ ["Elevador de Santa Justa","Lisboa","—","off","Fechado, assim como o miradouro, sem data de reabertura. Ver por fora."],
+ ["Museu Nacional do Azulejo","Lisboa","€10","off","Fechado para obras, sem data. Sair do roteiro por enquanto."],
+ ["Lisboa Card","","—","no","Com dois lugares fechados e reserva à parte nos outros, não compensa."]
+];
+document.getElementById('tes').innerHTML=es.map(row).join('');
+document.getElementById('tpt').innerHTML=pt.map(row).join('');
+
+const bud=[["Sagrada Família",26],["Park Güell",18],["Montserrat",12],["Teleférico de Montjuïc",17.10],["Castelo de Montjuïc",12],["Oceanário + Telecabine",33.90],["Castelo de São Jorge",17],["Mosteiro dos Jerónimos",18],["Torre de Belém",15],["Capela dos Ossos",7],["Museu de Cera de Fátima",10.60],["Museu do Santuário",3],["Monsaraz",1]];
+const eu=n=>'€'+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const tot=bud.reduce((a,b)=>a+b[1],0);
+document.getElementById('bud').innerHTML=bud.map(b=>`<tr><td>${b[0]}</td><td class="n">${eu(b[1])}</td></tr>`).join('')+`<tr class="tot"><td>Total</td><td class="n">${eu(tot)}</td></tr>`;
+document.getElementById('btot').textContent=eu(tot);
+
+const groups=[
+ ["Agora",["Park Güell, 16/02, 13h30 ou 14h","Casa Batlló, 16/02, 16h45 ou 17h","Forfait de Grandvalira, 18/02","Aluguel de equipamento e aula de esqui","Hotel em El Tarter ou Canillo, 17/02","Carro: retirada no aeroporto, devolução em Sants","Carro: autorização para Andorra, seguro, correntes e pneus de inverno por escrito"]],
+ ["Quando abrir",["Sagrada Família, 16/02, 9h","Torre de Belém","Mosteiro dos Jerónimos","Montserrat, ingresso de €12"]],
+ ["Depois",["Oceanário + Telecabine","Trem Barcelona–Madrid, 21/02, perto das 14h","Data do Barcelona x Levante","Camp Nou ou ingresso do jogo","Tibidabo"]]
+];
+let st={};try{st=JSON.parse(localStorage.getItem('eu-chk')||'{}')}catch(e){}
+const ck=document.getElementById('chk');
+const render=()=>{let k=0;ck.innerHTML=groups.map(g=>`<h3>${g[0]}</h3><ul class="chk">${g[1].map(t=>{const i=k++;return `<li><label><input type="checkbox" id="c${i}" ${st[i]?'checked':''}><span>${t}</span></label></li>`}).join('')}</ul>`).join('')};
+render();
+ck.addEventListener('change',e=>{const i=e.target.id.slice(1);st[i]=e.target.checked;try{localStorage.setItem('eu-chk',JSON.stringify(st))}catch(err){}});
+document.getElementById('reset').addEventListener('click',()=>{st={};try{localStorage.removeItem('eu-chk')}catch(err){}render()});
+}
+</script>
+</body>
+</html>
