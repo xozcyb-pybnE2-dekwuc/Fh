@@ -161,7 +161,7 @@ footer{font-size:13px;color:var(--soft)}
 <div class="fg"><b>12 dias</b><span>de 11 a 22/02/2027</span></div>
 <div class="fg"><b>5 + 6 + 1</b><span>dias em Portugal, Barcelona e Madrid</span></div>
 <div class="fg"><b>3 ingressos</b><span>para comprar já</span></div>
-<div class="fg"><b>≈ €201</b><span>de ingressos com preço fixo, por pessoa</span></div>
+<div class="fg"><b>≈ €205</b><span>de ingressos com preço fixo, por pessoa</span></div>
 </div>
 </div>
 </header>
@@ -394,7 +394,7 @@ document.getElementById('days').innerHTML=days.map(x=>(x.c&&x.c!==lastC?(lastC=x
 const S={buy:["s-ok","Comprado ✓"],ok:["s-ok","À venda"],hold:["s-ok","À venda, mas esperar"],w:["s-w","Aguardar"],loc:["s-loc","No local"],no:["s-no","Não comprar"],off:["s-off","Fechado"]};
 const row=r=>`<tr><td><b>${r[0]}</b>${r[1]?`<br><small>${r[1]}</small>`:''}</td><td class="p">${r[2]}</td><td><span class="st ${S[r[3]][0]}">${S[r[3]][1]}</span></td><td>${r[4]}</td></tr>`;
 const es=[
- ["Sagrada Família","16/02, 9h · com torre","€36","buy","Comprado. Com chuva ou vento forte a torre pode fechar: confiram as condições de reembolso."],
+ ["Sagrada Família","16/02, 9h · com torre","€40","buy","Comprado. Com chuva ou vento forte a torre pode fechar: confiram as condições de reembolso."],
  ["Park Güell","16/02, 13h30–14h","€18","ok","Dia 16/02/2027 já liberado. Comprar agora."],
  ["Casa Batlló","16/02, 16h45–17h","varia por horário","ok","Fevereiro todo aberto. Silver se quiserem o terraço, Blue é o mais barato."],
  ["Grandvalira: forfait","18/02","varia","ok","Obrigatório mesmo com aula. Comprar antes sai até 15% mais barato."],
@@ -428,7 +428,7 @@ const pt=[
 document.getElementById('tes').innerHTML=es.map(row).join('');
 document.getElementById('tpt').innerHTML=pt.map(row).join('');
 
-const bud=[["Sagrada Família com torre",36],["Park Güell",18],["Montserrat",12],["Teleférico de Montjuïc",17.10],["Castelo de Montjuïc",12],["Oceanário + Telecabine",33.90],["Castelo de São Jorge",17],["Mosteiro dos Jerónimos",18],["Torre de Belém",15],["Capela dos Ossos",7],["Museu de Cera de Fátima",10.60],["Museu do Santuário",3],["Monsaraz",1]];
+const bud=[["Sagrada Família com torre",40],["Park Güell",18],["Montserrat",12],["Teleférico de Montjuïc",17.10],["Castelo de Montjuïc",12],["Oceanário + Telecabine",33.90],["Castelo de São Jorge",17],["Mosteiro dos Jerónimos",18],["Torre de Belém",15],["Capela dos Ossos",7],["Museu de Cera de Fátima",10.60],["Museu do Santuário",3],["Monsaraz",1]];
 const eu=n=>'€'+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
 const tot=bud.reduce((a,b)=>a+b[1],0);
 document.getElementById('bud').innerHTML=bud.map(b=>`<tr><td>${b[0]}</td><td class="n">${eu(b[1])}</td></tr>`).join('')+`<tr class="tot"><td>Total</td><td class="n">${eu(tot)}</td></tr>`;
